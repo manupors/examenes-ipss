@@ -1,0 +1,50 @@
+name: Web
+on:
+  push:
+    branches: [main]
+    paths: ['albumes/**', '.github/workflows/web.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    services:
+      mysql:
+        image: mysql:8.0
+        env:
+          MYSQL_ROOT_PASSWORD: prueba
+        ports: ['3306:3306']
+        options: >-
+          --health-cmd "mysqladmin ping -h 127.0.0.1 -pprueba" --health-interval 5s --health-retries 20
+    env:
+      DB_HOST: 127.0.0.1
+      DB_PASSWORD: prueba
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: '17', cache: maven }
+      - run: mkdir -p resultados
+      - name: Pruebas automáticas
+        working-directory: albumes
+        run: |
+          set -o pipefail
+          sh mvnw -B test 2>&1 | tee ../resultados/mvn-test.log
+      - name: Iniciar con MySQL y probar los endpoints
+        if: always()
+        working-directory: albumes
+        run: |
+          sh mvnw -B -DskipTests package > ../resultados/package.log 2>&1
+          java -jar target/albumes-1.0.0.jar > ../resultados/aplicacion.log 2>&1 &
+          for i in $(seq 60); do curl -sf localhost:8080/api/albumes > /dev/null && break; sleep 2; done
+          curl -sN --max-time 40 localhost:8080/api/auditoria/en-vivo > ../resultados/en-vivo.txt &
+          sleep 2
+          set -o pipefail
+          java -Dfile.encoding=UTF-8 pruebas/Pruebas.java | tee ../resultados/pruebas.log
+          curl -s localhost:8080/v3/api-docs > ../resultados/openapi.json
+      - name: Guardar evidencias
+        if: always()
+        run: |
+          cp albumes/evidencias.html resultados/ || true
+          bash .github/scripts/publicar.sh resultados web

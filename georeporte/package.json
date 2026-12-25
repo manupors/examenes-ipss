@@ -1,0 +1,58 @@
+{
+  "name": "georeporte",
+  "version": "1.0.0",
+  "scripts": {
+    "ng": "ng",
+    "start": "ionic serve",
+    "build": "ng build",
+    "serve:mock": "ng serve -c mock --port 8100",
+    "api": "node mock-api/server.mjs",
+    "cap:sync": "ng build && cap sync",
+    "android": "ng build && cap sync android && cap open android"
+  },
+  "prettier": {
+    "printWidth": 100,
+    "singleQuote": true,
+    "overrides": [
+      {
+        "files": "*.html",
+        "options": {
+          "parser": "angular"
+        }
+      }
+    ]
+  },
+  "private": true,
+  "dependencies": {
+    "@angular/common": "^20.3.0",
+    "@angular/compiler": "^20.3.0",
+    "@angular/core": "^20.3.0",
+    "@angular/forms": "^20.3.0",
+    "@angular/platform-browser": "^20.3.0",
+    "@angular/router": "^20.3.0",
+    "@capacitor/android": "^7.6.11",
+    "@capacitor/app": "^7.1.2",
+    "@capacitor/camera": "^7.0.5",
+    "@capacitor/core": "^7.6.11",
+    "@capacitor/geolocation": "^7.1.8",
+    "@capacitor/haptics": "^7.0.5",
+    "@capacitor/network": "^7.0.4",
+    "@capacitor/preferences": "^7.0.4",
+    "@capacitor/status-bar": "^7.0.6",
+    "@ionic/angular": "^8.8.22",
+    "@ionic/pwa-elements": "^3.4.0",
+    "ionicons": "^8.1.1",
+    "rxjs": "~7.8.0",
+    "tslib": "^2.3.0",
+    "zone.js": "~0.15.0"
+  },
+  "devDependencies": {
+    "@angular/build": "^20.3.43",
+    "@angular/cli": "^20.3.43",
+    "@angular/compiler-cli": "^20.3.0",
+    "@capacitor/cli": "^7.6.11",
+    "@ionic/cli": "^7.2.1",
+    "typescript": "~5.9.2"
+  },
+  "description": "GeoReporte: registro de incidencias urbanas en terreno (Ionic + Capacitor)"
+}

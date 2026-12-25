@@ -1,0 +1,8 @@
+.photo { padding: 16px 16px 8px; text-align: center; }
+.photo img { width: 100%; max-height: 220px; object-fit: cover; border-radius: var(--app-radius); display: block; }
+.photo-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding: 20px 14px; background: var(--app-tint); border-radius: var(--app-radius); }
+.location { margin: 0 16px 8px; padding: 0; border-radius: var(--app-radius); }
+.location ion-icon { font-size: 26px; margin-inline-end: 12px; }
+.location h3 { font-weight: 600; }
+.fields { display: grid; gap: 14px; padding: 8px 16px 24px; }
+.save-bar { --padding-start: 16px; --padding-end: 16px; }

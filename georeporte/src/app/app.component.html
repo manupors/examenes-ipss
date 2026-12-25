@@ -1,0 +1,46 @@
+<ion-app>
+  <ion-menu contentId="main" type="overlay">
+    <ion-header>
+      <ion-toolbar color="primary"><ion-title>GeoReporte</ion-title></ion-toolbar>
+    </ion-header>
+    <ion-content>
+      <ion-list lines="none">
+        <ion-list-header><ion-label>Filtrar por categoría</ion-label></ion-list-header>
+        <ion-menu-toggle>
+          <ion-item button [detail]="false" (click)="filter(null)" [class.selected]="!store.categoryFilter()">
+            <ion-icon slot="start" name="albums-outline" aria-hidden="true" />
+            <ion-label>Todas</ion-label>
+          </ion-item>
+          @for (c of categories; track c.key) {
+            <ion-item button [detail]="false" (click)="filter(c.key)" [class.selected]="store.categoryFilter() === c.key">
+              <ion-icon slot="start" [name]="c.icon" aria-hidden="true" />
+              <ion-label>{{ c.label }}</ion-label>
+            </ion-item>
+          }
+        </ion-menu-toggle>
+      </ion-list>
+
+      <ion-list lines="none">
+        <ion-list-header><ion-label>Datos</ion-label></ion-list-header>
+        <ion-item button [detail]="false" (click)="syncNow()" [disabled]="store.syncing()">
+          @if (store.syncing()) {
+            <ion-spinner slot="start" name="crescent" />
+          } @else {
+            <ion-icon slot="start" name="sync-outline" aria-hidden="true" />
+          }
+          <ion-label>Sincronizar ahora</ion-label>
+          @if (store.pendingCount()) {
+            <ion-badge slot="end" color="warning">{{ store.pendingCount() }}</ion-badge>
+          }
+        </ion-item>
+        <ion-menu-toggle>
+          <ion-item button [detail]="false" (click)="goSettings()">
+            <ion-icon slot="start" name="settings-outline" aria-hidden="true" />
+            <ion-label>Estado y ajustes</ion-label>
+          </ion-item>
+        </ion-menu-toggle>
+      </ion-list>
+    </ion-content>
+  </ion-menu>
+  <ion-router-outlet id="main" />
+</ion-app>

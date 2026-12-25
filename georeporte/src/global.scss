@@ -1,0 +1,51 @@
+@import '@ionic/angular/css/core.css';
+@import '@ionic/angular/css/normalize.css';
+@import '@ionic/angular/css/structure.css';
+@import '@ionic/angular/css/typography.css';
+@import '@ionic/angular/css/padding.css';
+@import '@ionic/angular/css/text-alignment.css';
+
+ion-card { margin: 0 var(--app-gap) 12px; border-radius: var(--app-radius); box-shadow: 0 1px 3px rgb(11 79 92 / 14%); }
+ion-list { background: transparent; }
+ion-button { min-height: 44px; text-transform: none; letter-spacing: 0; font-weight: 600; }
+ion-button::part(native) { border-radius: 10px; }
+ion-segment-button { min-height: 44px; text-transform: none; letter-spacing: 0; --padding-start: 4px; --padding-end: 4px; }
+ion-tab-button { font-weight: 600; font-size: .75rem; }
+ion-searchbar { --border-radius: 10px; --background: #fff; }
+ion-back-button { text-transform: none; }
+ion-toolbar[color='primary'] ion-spinner { color: #fff; }
+.fields ion-input, .fields ion-textarea, .fields ion-select { --background: #fff; --highlight-color-valid: var(--ion-color-primary); --highlight-color-focused: var(--ion-color-primary); --border-radius: 10px; }
+
+.section { font-size: 1rem; font-weight: 700; margin: 22px 16px 10px; }
+.note { color: var(--app-muted); font-size: .875rem; margin: 4px 16px 14px; }
+
+// Jerarquía: título fuerte, metadatos secundarios más chicos y suaves.
+ion-item ion-label.ion-text-wrap h2 { font-size: 1.05rem; font-weight: 700; line-height: 1.3; margin: 0 0 4px; }
+ion-item ion-label p { color: var(--app-muted); }
+ion-item ion-label p.credit { font-size: .75rem; }
+
+ion-badge.status { display: inline-flex; align-items: center; gap: 4px; padding: 5px 9px; border-radius: 8px; font-size: .78rem; font-weight: 600; }
+.pendiente { --background: var(--status-pendiente-bg); --color: var(--status-pendiente-fg); }
+.en_revision { --background: var(--status-en_revision-bg); --color: var(--status-en_revision-fg); }
+.resuelto { --background: var(--status-resuelto-bg); --color: var(--status-resuelto-fg); }
+.offline { --background: var(--status-offline-bg); --color: var(--status-offline-fg); }
+.rejected { --background: #f9dcd9; --color: #8c1d16; }
+
+ion-chip { font-weight: 600; }
+ion-chip.on { --background: var(--ion-color-primary); --color: #fff; }
+
+ion-menu ion-item.selected { --background: var(--app-tint); --color: var(--ion-color-primary); font-weight: 700; }
+
+.offline-banner { display: flex; align-items: center; gap: 10px; padding: 10px 16px; background: #3c3c52; color: #fff; font-size: .9rem; }
+.offline-banner ion-icon { font-size: 20px; flex: none; }
+
+.empty { text-align: center; padding: 56px 32px; }
+.empty ion-icon { font-size: 52px; color: var(--ion-color-primary); }
+.empty h2 { font-size: 1.2rem; font-weight: 700; margin: 12px 0 6px; }
+.empty p { color: var(--app-muted); line-height: 1.45; margin: 0 0 18px; }
+
+ion-toast { --border-radius: var(--app-radius); --button-color: #fff; --color: #fff; }
+.toast-success { --background: #14532a; }
+.toast-warning { --background: #5c3b00; }
+.toast-danger { --background: #8c1d16; }
+.alert-danger.sc-ion-alert-md, .alert-danger.sc-ion-alert-ios { color: var(--ion-color-danger); }

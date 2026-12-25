@@ -1,0 +1,59 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-buttons slot="start"><ion-back-button defaultHref="/tabs/reportes" /></ion-buttons>
+    <ion-title>Detalle</ion-title>
+    @if (report(); as r) {
+      <ion-buttons slot="end">
+        <ion-button [routerLink]="['/editar', r.id]"><ion-icon slot="start" name="create-outline" aria-hidden="true" />Editar</ion-button>
+      </ion-buttons>
+    }
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <app-offline-banner />
+  @if (report(); as r) {
+    @if (photo(); as src) { <img class="cover" [src]="src" alt="Foto de la incidencia" /> }
+    <article>
+      <h1>{{ r.title }}</h1>
+      <app-status-badge [status]="r.status" [sync]="r.sync" />
+      <p class="description">{{ r.description }}</p>
+    </article>
+
+    <h2 class="section">Cambiar estado</h2>
+    <ion-segment [value]="r.status" (ionChange)="changeStatus($event.detail.value)">
+      @for (s of statuses; track s.key) {
+        <ion-segment-button [value]="s.key"><ion-label>{{ s.label }}</ion-label></ion-segment-button>
+      }
+    </ion-segment>
+
+    <h2 class="section">Datos</h2>
+    <ion-card>
+      <ion-list lines="inset">
+        <ion-item><ion-label><p>Categoría</p>{{ categories[r.category].label }}</ion-label></ion-item>
+        <ion-item><ion-label><p>Prioridad</p>{{ priorities[r.priority] }}</ion-label></ion-item>
+        <ion-item><ion-label><p>Registrado</p>{{ r.createdAt ? (r.createdAt | date: "d 'de' MMMM 'de' y, HH:mm") : 'Sin fecha' }}</ion-label></ion-item>
+        @if (r.location; as p) {
+          <ion-item>
+            <ion-label class="ion-text-wrap"><p>Ubicación</p>{{ r.address ?? 'Dirección no disponible' }}
+              <p>{{ p.lat.toFixed(5) }}, {{ p.lng.toFixed(5) }} (±{{ p.accuracy }} m)</p>
+              @if (r.address) { <p class="credit">© OpenStreetMap</p> }</ion-label>
+            <ion-button slot="end" fill="outline" [href]="mapUrl()!" target="_blank" rel="noopener">Ver mapa</ion-button>
+          </ion-item>
+        }
+        @if (r.weather; as w) {
+          <ion-item><ion-label><p>Clima al registrar</p>{{ w.temperature }} °C, {{ w.condition.toLowerCase() }}</ion-label></ion-item>
+        }
+      </ion-list>
+    </ion-card>
+    <div class="ion-padding">
+      <ion-button expand="block" fill="outline" color="danger" (click)="remove()">
+        <ion-icon slot="start" name="trash-outline" aria-hidden="true" />Eliminar reporte
+      </ion-button>
+    </div>
+  } @else {
+    <app-empty-state icon="document-text-outline" title="Reporte no encontrado"
+      text="Puede haber sido eliminado desde otro teléfono." actionLabel="Volver a la lista"
+      (action)="router.navigateByUrl('/tabs/reportes')" />
+  }
+</ion-content>

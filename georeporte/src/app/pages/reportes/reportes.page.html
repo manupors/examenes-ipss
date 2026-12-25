@@ -1,0 +1,92 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-buttons slot="start"><ion-menu-button aria-label="Abrir menú" /></ion-buttons>
+    <ion-title>Reportes</ion-title>
+    @if (store.loading() || searching()) {
+      <ion-spinner slot="end" name="crescent" class="ion-margin-end" aria-label="Actualizando" />
+    }
+  </ion-toolbar>
+  <ion-toolbar color="primary">
+    <ion-searchbar
+      placeholder="Buscar por título, detalle o calle"
+      [value]="store.search()"
+      (ionInput)="store.search.set($event.detail.value ?? '')" />
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <app-offline-banner />
+  <ion-refresher slot="fixed" (ionRefresh)="refresh($event)"><ion-refresher-content /></ion-refresher>
+
+  <div class="chips" role="group" aria-label="Filtrar por estado">
+    @for (s of statuses; track s.key) {
+      <ion-chip [outline]="store.statusFilter() !== s.key" [class.on]="store.statusFilter() === s.key"
+        (click)="toggleStatus(s.key)">
+        <ion-icon [name]="s.icon" aria-hidden="true" /><ion-label>{{ s.label }}</ion-label>
+      </ion-chip>
+    }
+    @if (store.categoryFilter(); as c) {
+      <ion-chip class="on" (click)="store.categoryFilter.set(null)">
+        <ion-label>{{ categories[c].label }}</ion-label><ion-icon name="close-circle-outline" aria-label="Quitar filtro" />
+      </ion-chip>
+    }
+  </div>
+
+  @if (store.loading() && !store.reports().length) {
+    <ion-list lines="none" aria-busy="true">
+      @for (n of skeletons; track n) {
+        <ion-card><ion-item>
+          <ion-thumbnail slot="start"><ion-skeleton-text [animated]="true" /></ion-thumbnail>
+          <ion-label>
+            <ion-skeleton-text [animated]="true" style="width: 80%; height: 16px" />
+            <ion-skeleton-text [animated]="true" style="width: 55%" />
+            <ion-skeleton-text [animated]="true" style="width: 35%" />
+          </ion-label>
+        </ion-item></ion-card>
+      }
+    </ion-list>
+  } @else if (store.filtered().length) {
+    <ion-list lines="none">
+      @for (r of store.filtered(); track r.id) {
+        <ion-card>
+          <ion-item button [detail]="false" [routerLink]="['/reporte', r.id]">
+            <ion-thumbnail slot="start">
+              @if (r.thumb) {
+                <img [src]="r.thumb" alt="" loading="lazy" />
+              } @else {
+                <div class="no-photo"><ion-icon [name]="categories[r.category].icon" aria-hidden="true" /></div>
+              }
+            </ion-thumbnail>
+            <ion-label class="ion-text-wrap">
+              <h2>{{ r.title }}</h2>
+              <p class="meta">
+                {{ categories[r.category].label }}, prioridad {{ priorities[r.priority].toLowerCase() }}
+              </p>
+              <p class="meta">{{ r.address || (r.createdAt ? (r.createdAt | date: "d MMM, HH:mm") : 'Sin fecha') }}</p>
+              <app-status-badge [status]="r.status" [sync]="r.sync" />
+            </ion-label>
+          </ion-item>
+        </ion-card>
+      }
+    </ion-list>
+    <ion-infinite-scroll [disabled]="!store.hasMore() || !network.online() || filtering()" (ionInfinite)="more($event)">
+      <ion-infinite-scroll-content loadingText="Cargando más reportes" />
+    </ion-infinite-scroll>
+  } @else if (filtering()) {
+    <app-empty-state icon="search-outline" title="Sin coincidencias"
+      text="Ningún reporte cumple con la búsqueda y los filtros aplicados."
+      actionLabel="Quitar filtros" (action)="store.clearFilters()" />
+  } @else if (store.error() || !network.online()) {
+    <app-empty-state icon="cloud-offline-outline" title="No se pudo cargar la lista"
+      [text]="store.error() ?? 'No hay conexión y aún no existen datos guardados en este teléfono.'"
+      actionLabel="Reintentar" (action)="sync()" />
+  } @else {
+    <app-empty-state icon="document-text-outline" title="Aún no hay reportes"
+      text="Registre un bache, una luminaria apagada u otro problema de su barrio."
+      actionLabel="Crear primer reporte" (action)="newReport()" />
+  }
+
+  <ion-fab slot="fixed" vertical="bottom" horizontal="end">
+    <ion-fab-button color="secondary" (click)="newReport()" aria-label="Nuevo reporte"><ion-icon name="add" /></ion-fab-button>
+  </ion-fab>
+</ion-content>

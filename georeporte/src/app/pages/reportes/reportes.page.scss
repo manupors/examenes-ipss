@@ -1,0 +1,7 @@
+.chips { display: flex; gap: 4px; overflow-x: auto; padding: 8px 12px 0; scrollbar-width: none; }
+.chips ion-chip { flex: none; min-height: 44px; }
+ion-list { padding-bottom: 88px; }
+ion-thumbnail { --size: 84px; margin: 12px 14px 12px 0; }
+ion-thumbnail img, .no-photo { width: 100%; height: 100%; border-radius: var(--app-radius); object-fit: cover; }
+.no-photo { display: grid; place-items: center; background: var(--app-tint); color: var(--ion-color-primary); font-size: 30px; }
+app-status-badge { margin-top: 6px; }

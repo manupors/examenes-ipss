@@ -1,0 +1,80 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-buttons slot="start">
+      @if (editing()) { <ion-back-button defaultHref="/tabs/reportes" /> }
+      @else { <ion-menu-button aria-label="Abrir menú" /> }
+    </ion-buttons>
+    <ion-title>{{ editing() ? 'Editar reporte' : 'Nuevo reporte' }}</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <app-offline-banner />
+  <form [formGroup]="form" (ngSubmit)="save()">
+    <section class="photo">
+      @if (photo(); as src) {
+        <img [src]="src" alt="Foto de la incidencia" />
+        <ion-button fill="clear" color="danger" type="button" (click)="removePhoto()">
+          <ion-icon slot="start" name="trash-outline" aria-hidden="true" />Quitar foto
+        </ion-button>
+      } @else {
+        <div class="photo-actions">
+          <ion-button type="button" (click)="addPhoto('camera')" [disabled]="capturing()">
+            <ion-icon slot="start" name="camera-outline" aria-hidden="true" />Tomar foto
+          </ion-button>
+          <ion-button type="button" fill="outline" (click)="addPhoto('gallery')" [disabled]="capturing()">
+            <ion-icon slot="start" name="images-outline" aria-hidden="true" />Galería
+          </ion-button>
+        </div>
+      }
+    </section>
+
+    <ion-list lines="none" class="location">
+      <ion-item>
+        <ion-icon slot="start" name="location-outline" color="primary" aria-hidden="true" />
+        <ion-label class="ion-text-wrap" aria-live="polite">
+          @if (locating() && !location()) {
+            <h3>Obteniendo ubicación</h3><p>Puede seguir completando el formulario.</p>
+          } @else if (location(); as p) {
+            <h3>{{ info().address ?? 'Ubicación registrada' }}</h3>
+            <p>{{ p.lat.toFixed(5) }}, {{ p.lng.toFixed(5) }} (±{{ p.accuracy }} m)</p>
+            @if (info().address) { <p class="credit">Dirección: © OpenStreetMap</p> }
+            @if (info().weather; as w) { <p>{{ w.temperature }} °C, {{ w.condition.toLowerCase() }}</p> }
+          } @else {
+            <h3>Sin ubicación</h3><p>{{ locationError() ?? 'Toque Ubicar para agregarla.' }}</p>
+          }
+        </ion-label>
+        <ion-button slot="end" fill="outline" type="button" (click)="locate()" [disabled]="locating()">
+          @if (locating()) { <ion-spinner name="crescent" aria-label="Ubicando" /> }
+          @else { {{ location() ? 'Actualizar' : 'Ubicar' }} }
+        </ion-button>
+      </ion-item>
+    </ion-list>
+
+    <div class="fields">
+      <ion-input formControlName="title" label="Título" labelPlacement="stacked" fill="outline"
+        placeholder="Ej.: Bache frente al consultorio" [maxlength]="80" [counter]="true" autocapitalize="sentences"
+        [errorText]="errorOf('title')" />
+      <ion-select formControlName="category" label="Categoría" labelPlacement="stacked" fill="outline"
+        placeholder="Elegir" interface="action-sheet" cancelText="Cancelar" [errorText]="errorOf('category')">
+        @for (c of categories; track c.key) { <ion-select-option [value]="c.key">{{ c.label }}</ion-select-option> }
+      </ion-select>
+      <ion-select formControlName="priority" label="Prioridad" labelPlacement="stacked" fill="outline"
+        interface="action-sheet" cancelText="Cancelar">
+        @for (p of priorities; track p.key) { <ion-select-option [value]="p.key">{{ p.label }}</ion-select-option> }
+      </ion-select>
+      <ion-textarea formControlName="description" label="Descripción" labelPlacement="stacked" fill="outline"
+        placeholder="Qué ocurre y a quién afecta" [rows]="4" [autoGrow]="true" [maxlength]="400" [counter]="true"
+        autocapitalize="sentences" [errorText]="errorOf('description')" />
+    </div>
+  </form>
+</ion-content>
+
+<ion-footer>
+  <ion-toolbar class="save-bar">
+    <ion-button expand="block" type="button" (click)="save()" [disabled]="saving()">
+      @if (saving()) { <ion-spinner name="crescent" aria-label="Guardando" /> }
+      @else { {{ editing() ? 'Guardar cambios' : 'Guardar reporte' }} }
+    </ion-button>
+  </ion-toolbar>
+</ion-footer>

@@ -1,0 +1,53 @@
+// Paleta y medidas compartidas por todas las vistas.
+// Se carga después de global.scss para prevalecer sobre los colores por defecto de Ionic.
+:root {
+  // Contraste: blanco sobre primary supera 8:1.
+  --ion-color-primary: #0b4f5c;
+  --ion-color-primary-rgb: 11, 79, 92;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #0a4651;
+  --ion-color-primary-tint: #23616c;
+
+  // Un solo acento cálido, reservado para la acción principal (FAB).
+  --ion-color-secondary: #f2a51a;
+  --ion-color-secondary-rgb: 242, 165, 26;
+  --ion-color-secondary-contrast: #1d1a12;
+  --ion-color-secondary-contrast-rgb: 29, 26, 18;
+  --ion-color-secondary-shade: #d59117;
+  --ion-color-secondary-tint: #f3ae31;
+
+  --ion-color-danger: #b3261e;
+  --ion-color-danger-rgb: 179, 38, 30;
+  --ion-color-danger-contrast: #ffffff;
+  --ion-color-danger-contrast-rgb: 255, 255, 255;
+  --ion-color-danger-shade: #9e211a;
+  --ion-color-danger-tint: #bb3c35;
+
+  --ion-background-color: #f2f5f5;
+  --ion-background-color-rgb: 242, 245, 245;
+  --ion-text-color: #172326;
+  --ion-text-color-rgb: 23, 35, 38;
+  --ion-item-background: #ffffff;
+  --ion-card-background: #ffffff;
+  --ion-toolbar-background: #ffffff;
+  --ion-tab-bar-background: #ffffff;
+  --ion-tab-bar-color: #55666a;
+  --ion-tab-bar-color-selected: #0b4f5c;
+
+  // Ritmo: radio y separación únicos.
+  --app-radius: 12px;
+  --app-gap: 16px;
+  --app-tint: #dfecee;
+  --app-muted: #4d5f63;
+
+  // Estados: pares fondo/texto con contraste superior a 4,5:1.
+  --status-pendiente-bg: #ffe6b8;
+  --status-pendiente-fg: #6b4300;
+  --status-en_revision-bg: #d5e5fb;
+  --status-en_revision-fg: #12427f;
+  --status-resuelto-bg: #d1efd9;
+  --status-resuelto-fg: #14532a;
+  --status-offline-bg: #e2e2ea;
+  --status-offline-fg: #3c3c52;
+}
