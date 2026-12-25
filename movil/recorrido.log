@@ -1,25 +1,8 @@
-node:internal/process/promises:394
-    triggerUncaughtException(err, true /* fromPromise */);
-    ^
-
-browserType.connectOverCDP: Protocol error (Browser.setDownloadBehavior): Browser context management is not supported.
-Call log:
-  - <ws preparing> retrieving websocket url from http://localhost:9222
-  - <ws connecting> ws://localhost:9222/devtools/browser
-  - <ws connected> ws://localhost:9222/devtools/browser
-  - <ws disconnecting> ws://localhost:9222/devtools/browser
-  - <ws disconnected> ws://localhost:9222/devtools/browser code=1006 reason=
-
-    at /home/runner/work/examenes-ipss/examenes-ipss/.github/scripts/emulador.cjs:18:34
-    at Object.<anonymous> (/home/runner/work/examenes-ipss/examenes-ipss/.github/scripts/emulador.cjs:52:3) {
-  log: [
-    '  - <ws preparing> retrieving websocket url from http://localhost:9222',
-    '  - <ws connecting> ws://localhost:9222/devtools/browser',
-    '  - <ws connected> ws://localhost:9222/devtools/browser',
-    '  - <ws disconnecting> ws://localhost:9222/devtools/browser',
-    '  - <ws disconnected> ws://localhost:9222/devtools/browser code=1006 reason='
-  ],
-  name: 'Error'
-}
-
-Node.js v22.24.0
+OK lista
+OK permiso GPS
+OK cámara
+OK crear
+OK detalle
+OK sin conexión
+OK reconexión
+OK menú
