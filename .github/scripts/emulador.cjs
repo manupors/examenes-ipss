@@ -1,5 +1,5 @@
 // Maneja el WebView de la app por DevTools; los permisos nativos se aceptan con adb.
-const { chromium } = require('playwright-core');
+const { _android: android } = require('playwright-core');
 const { execSync } = require('node:child_process');
 const fs = require('node:fs');
 const sh = (c) => execSync(c, { encoding: 'utf8', maxBuffer: 5e7 });
@@ -15,8 +15,9 @@ function tap(regex) {
   return false;
 }
 (async () => {
-  const browser = await chromium.connectOverCDP('http://localhost:9222');
-  const page = browser.contexts()[0].pages()[0];
+  const [device] = await android.devices();
+  const page = await (await device.webView({ pkg: 'cl.ipss.georeporte' })).page();
+  page.setDefaultTimeout(15000);
   const red = [];
   page.on('response', (r) => { if (/^https:\/\/(jsonp|nomin|api\.open)/.test(r.url())) red.push(`${r.request().method()} ${r.url()} ${r.status()}`); });
   const paso = async (n, f) => { try { await f(); console.log('OK', n); } catch (e) { console.log('FALLA', n, e.message.split('\n')[0]); } };
@@ -48,5 +49,6 @@ function tap(regex) {
   await paso('reconexión', async () => { sh('adb shell svc wifi enable; adb shell svc data enable'); await shot('11_reconexion', 20000); });
   await paso('menú', async () => { await page.locator('app-reportes ion-menu-button').click(); await shot('12_menu'); await page.locator('ion-menu ion-item', { hasText: 'Estado y ajustes' }).click(); await shot('13_solicitudes', 1500); });
   fs.writeFileSync('resultados/red.log', red.join('\n'));
-  await browser.close();
+  await device.close();
+  process.exit(0);
 })();

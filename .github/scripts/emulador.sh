@@ -9,8 +9,6 @@ adb shell screenrecord --time-limit 170 /sdcard/demo.mp4 &
 adb shell am start -n $APP/.MainActivity
 foto 01_inicio 15
 npm install --no-save --prefix /tmp/pw playwright-core > /dev/null
-PID=$(adb shell pidof $APP | tr -d '\r')
-adb forward tcp:9222 localabstract:webview_devtools_remote_$PID
 NODE_PATH=/tmp/pw/node_modules node .github/scripts/emulador.cjs 2>&1 | tee $R/recorrido.log
 adb shell pkill -INT screenrecord; sleep 4
 adb pull /sdcard/demo.mp4 $R/demo.mp4
