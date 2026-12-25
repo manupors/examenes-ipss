@@ -37,7 +37,7 @@ jobs:
           target: google_apis
           arch: x86_64
           profile: pixel_6
-          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back emulated
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back emulated -change-locale es-CL -timezone America/Santiago
           script: bash .github/scripts/emulador.sh
       - name: Guardar evidencias
         if: always()
