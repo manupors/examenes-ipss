@@ -1,0 +1,106 @@
+12-25 20:29:21.016   339   339 D nativeloader: InitDefaultPublicLibraries for_preload=0: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libclang_rt.hwasan-aarch64-android.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-25 20:29:39.572   970   970 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-25 20:29:51.404   526   558 I ActivityManager: Start proc 2737:com.android.chrome/u0a150 for service {com.android.chrome/org.chromium.chrome.browser.customtabs.CustomTabsConnectionService}
+12-25 20:29:52.832   526   556 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.chrome/org.chromium.chrome.browser.quickactionsearchwidget.QuickActionSearchWidgetProvider$QuickActionSearchWidgetProviderSearch} won't be persisted.
+12-25 20:29:52.837   526   556 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.chrome/org.chromium.chrome.browser.quickactionsearchwidget.QuickActionSearchWidgetProvider$QuickActionSearchWidgetProviderDino} won't be persisted.
+12-25 20:29:52.837   526   556 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.chrome/org.chromium.chrome.browser.searchwidget.SearchWidgetProvider} won't be persisted.
+12-25 20:29:54.431   526   556 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.chrome/org.chromium.chrome.browser.quickactionsearchwidget.QuickActionSearchWidgetProvider$QuickActionSearchWidgetProviderSearch} won't be persisted.
+12-25 20:29:54.432   526   556 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.chrome/org.chromium.chrome.browser.quickactionsearchwidget.QuickActionSearchWidgetProvider$QuickActionSearchWidgetProviderDino} won't be persisted.
+12-25 20:29:54.571   526   556 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.chrome/org.chromium.chrome.browser.searchwidget.SearchWidgetProvider} won't be persisted.
+12-25 20:29:54.945   526   556 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.chrome/org.chromium.chrome.browser.quickactionsearchwidget.QuickActionSearchWidgetProvider$QuickActionSearchWidgetProviderSearch} won't be persisted.
+12-25 20:29:55.085   526   556 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.chrome/org.chromium.chrome.browser.quickactionsearchwidget.QuickActionSearchWidgetProvider$QuickActionSearchWidgetProviderDino} won't be persisted.
+12-25 20:29:55.093   526   556 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.chrome/org.chromium.chrome.browser.searchwidget.SearchWidgetProvider} won't be persisted.
+12-25 20:29:55.254   526   556 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.chrome/org.chromium.chrome.browser.quickactionsearchwidget.QuickActionSearchWidgetProvider$QuickActionSearchWidgetProviderSearch} won't be persisted.
+12-25 20:29:55.254   526   556 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.chrome/org.chromium.chrome.browser.quickactionsearchwidget.QuickActionSearchWidgetProvider$QuickActionSearchWidgetProviderDino} won't be persisted.
+12-25 20:29:55.254   526   556 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.chrome/org.chromium.chrome.browser.searchwidget.SearchWidgetProvider} won't be persisted.
+12-25 20:29:55.376   526   558 I ActivityManager: Start proc 3064:com.google.android.webview:webview_service/u0a134 for service {com.google.android.webview/org.chromium.android_webview.services.VariationsSeedServer}
+12-25 20:29:59.922   526   558 I ActivityManager: Start proc 3429:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0ai9000 for  {cl.ipss.georeporte/org.chromium.content.app.SandboxedProcessService0:0}
+12-25 20:30:00.315  3429  3429 I cr_WebViewApkApp: Launched version=113.0.5672.136 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-25 20:30:00.370   526   558 I ActivityManager: Start proc 3497:com.google.android.webview:webview_apk/u0a134 for service {com.google.android.webview/org.chromium.android_webview.nonembedded.AwComponentUpdateService}
+12-25 20:30:00.496  3266  3266 D Capacitor: Starting BridgeActivity
+12-25 20:30:00.545  3266  3266 D Capacitor: Registering plugin instance: CapacitorCookies
+12-25 20:30:00.559  3266  3266 D Capacitor: Registering plugin instance: WebView
+12-25 20:30:00.561  3266  3266 D Capacitor: Registering plugin instance: CapacitorHttp
+12-25 20:30:00.574  3266  3266 D Capacitor: Registering plugin instance: App
+12-25 20:30:00.576  3266  3266 D Capacitor: Registering plugin instance: Camera
+12-25 20:30:00.583  3266  3266 D Capacitor: Registering plugin instance: Geolocation
+12-25 20:30:00.621  3266  3266 D Capacitor: Registering plugin instance: Haptics
+12-25 20:30:00.623  3266  3266 D Capacitor: Registering plugin instance: Network
+12-25 20:30:00.625  3266  3266 D Capacitor: Registering plugin instance: Preferences
+12-25 20:30:00.640  3266  3266 D Capacitor: Registering plugin instance: StatusBar
+12-25 20:30:00.680  3266  3266 V Capacitor/StatusBarPlugin: Notifying listeners for event statusBarOverlayChanged
+12-25 20:30:00.680  3266  3266 D Capacitor/StatusBarPlugin: No listeners found for event statusBarOverlayChanged
+12-25 20:30:00.687  3266  3266 V Capacitor/StatusBarPlugin: Notifying listeners for event statusBarOverlayChanged
+12-25 20:30:00.687  3266  3266 D Capacitor/StatusBarPlugin: No listeners found for event statusBarOverlayChanged
+12-25 20:30:00.766  3266  3266 W Capacitor: Unable to read file at path public/plugins
+12-25 20:30:00.786  3266  3266 D Capacitor: Loading app at https://localhost
+12-25 20:30:00.896  3266  3266 D Capacitor: App started
+12-25 20:30:00.922  3266  3266 D Capacitor/AppPlugin: Firing change: true
+12-25 20:30:00.922  3266  3266 V Capacitor/AppPlugin: Notifying listeners for event appStateChange
+12-25 20:30:00.922  3266  3266 D Capacitor/AppPlugin: No listeners found for event appStateChange
+12-25 20:30:00.998  3266  3552 V Capacitor/NetworkPlugin: Notifying listeners for event networkStatusChange
+12-25 20:30:00.998  3266  3552 D Capacitor/NetworkPlugin: No listeners found for event networkStatusChange
+12-25 20:30:01.013  3266  3266 D Capacitor: App resumed
+12-25 20:30:01.147  3266  3415 D Capacitor: Handling local request: https://localhost/
+12-25 20:30:02.046  3266  3416 D Capacitor: Handling local request: https://localhost/chunk-PHJK53M4.js
+12-25 20:30:02.067  3266  3415 D Capacitor: Handling local request: https://localhost/chunk-WPIFUFXX.js
+12-25 20:30:02.086  3266  3419 D Capacitor: Handling local request: https://localhost/chunk-EYLGX27H.js
+12-25 20:30:02.092  3266  3427 D Capacitor: Handling local request: https://localhost/chunk-R76NTVVG.js
+12-25 20:30:02.114  3266  3441 D Capacitor: Handling local request: https://localhost/chunk-AG6LGUEH.js
+12-25 20:30:03.025  3266  3415 D Capacitor: Handling local request: https://localhost/chunk-FO7OTFRN.js
+12-25 20:30:03.026  3266  3415 D Capacitor: Handling local request: https://localhost/chunk-GT7ABGBU.js
+12-25 20:30:03.027  3266  3415 D Capacitor: Handling local request: https://localhost/chunk-3HLZ2OKE.js
+12-25 20:30:03.027  3266  3415 D Capacitor: Handling local request: https://localhost/chunk-2T7QPACQ.js
+12-25 20:30:03.028  3266  3415 D Capacitor: Handling local request: https://localhost/chunk-WH2HIQK6.js
+12-25 20:30:03.029  3266  3415 D Capacitor: Handling local request: https://localhost/polyfills-5CFQRCPP.js
+12-25 20:30:03.029  3266  3415 D Capacitor: Handling local request: https://localhost/main-5IFJ3E5Z.js
+12-25 20:30:03.030  3266  3415 D Capacitor: Handling local request: https://localhost/styles-IJZMDG5X.css
+12-25 20:30:03.218  3266  3415 D Capacitor: Handling local request: https://localhost/chunk-2NIBOUWM.js
+12-25 20:30:03.219  3266  3419 D Capacitor: Handling local request: https://localhost/chunk-NMFL75IO.js
+12-25 20:30:03.220  3266  3416 D Capacitor: Handling local request: https://localhost/chunk-I547WOKC.js
+12-25 20:30:03.242  3266  3415 D Capacitor: Handling local request: https://localhost/chunk-K2RO632B.js
+12-25 20:30:03.286  3266  3415 D Capacitor: Handling local request: https://localhost/chunk-S6EVBZYO.js
+12-25 20:30:03.289  3266  3419 D Capacitor: Handling local request: https://localhost/chunk-3EX3YBO6.js
+12-25 20:30:03.290  3266  3415 D Capacitor: Handling local request: https://localhost/chunk-2TRPRYP6.js
+12-25 20:30:03.290  3266  3419 D Capacitor: Handling local request: https://localhost/chunk-JHI3MBHO.js
+12-25 20:30:03.430  3497  3722 W cr_AWNetworkFetcherTask: 	at org.chromium.android_webview.nonembedded.NetworkFetcherTask.download(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:48)
+12-25 20:30:03.495  3266  3266 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 86851022, pluginId: Network, methodName: getStatus
+12-25 20:30:03.495  3266  3266 V Capacitor: callback: 86851022, pluginId: Network, methodName: getStatus, methodData: {}
+12-25 20:30:03.529  3266  3416 D Capacitor: Handling local request: https://localhost/favicon.ico
+12-25 20:30:03.599  3266  3266 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 86851023, pluginId: Network, methodName: addListener
+12-25 20:30:03.599  3266  3266 V Capacitor: callback: 86851023, pluginId: Network, methodName: addListener, methodData: {"eventName":"networkStatusChange"}
+12-25 20:30:03.606  3266  3266 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 86851024, pluginId: Preferences, methodName: get
+12-25 20:30:03.606  3266  3266 V Capacitor: callback: 86851024, pluginId: Preferences, methodName: get, methodData: {"key":"reports"}
+12-25 20:30:03.625  3266  3266 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 86851025, pluginId: Preferences, methodName: get
+12-25 20:30:03.625  3266  3266 V Capacitor: callback: 86851025, pluginId: Preferences, methodName: get, methodData: {"key":"queue"}
+12-25 20:30:03.630  3266  3266 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 86851026, pluginId: Preferences, methodName: get
+12-25 20:30:03.630  3266  3266 V Capacitor: callback: 86851026, pluginId: Preferences, methodName: get, methodData: {"key":"hidden"}
+12-25 20:30:03.641  3266  3266 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 86851027, pluginId: Preferences, methodName: get
+12-25 20:30:03.641  3266  3266 V Capacitor: callback: 86851027, pluginId: Preferences, methodName: get, methodData: {"key":"lastSync"}
+12-25 20:30:03.740  3266  3415 D Capacitor: Handling local request: https://localhost/chunk-6AHB3ZET.js
+12-25 20:30:03.917  3266  3415 D Capacitor: Handling local request: https://localhost/chunk-TIWE2BR4.js
+12-25 20:30:03.922  3266  3415 D Capacitor: Handling local request: https://localhost/chunk-VXZIXSKV.js
+12-25 20:30:04.034  3266  3415 D Capacitor: Handling local request: https://localhost/chunk-6JW7UM2N.js
+12-25 20:30:04.072  3266  3415 D Capacitor: Handling local request: https://localhost/chunk-VSOGABOD.js
+12-25 20:30:04.077  3266  3416 D Capacitor: Handling local request: https://localhost/chunk-ETYWXZMC.js
+12-25 20:30:05.898  3199  3293 W id.gms.unstable: Verification of java.net.URLStreamHandlerFactory org.chromium.net.impl.CronetUrlRequestContext.createURLStreamHandlerFactory() took 302.090ms (19.86 bytecodes/s) (1520B approximate peak alloc)
+12-25 20:30:08.563  3266  3266 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 86851028, pluginId: Preferences, methodName: set
+12-25 20:30:08.601  3266  3266 V Capacitor: callback: 86851028, pluginId: Preferences, methodName: set, methodData: {"key":"reports","value":"[{\"id\":\"remote-1\",\"remoteId\":\"1\",\"title\":\"sunt aut facere repellat provident occaecati excepturi optio reprehenderit\",\"description\":\"quia et suscipit\\nsuscipit recusandae consequuntur expedita et cum\\nreprehenderit molestiae ut ut quas totam\\nnostrum rerum est autem sunt rem eveniet architecto\",\"category\":\"otro\",\"priority\":\"media\",\"status\":\"pendiente\",\"createdAt\":\"\",\"updatedAt\":\"\",\"sync\":\"synced\"},{\"id\":\"remote-2\",\"remoteId\":\"2\",\"title\":\"qui est esse\",\"description\":\"est rerum tempore vitae\\nsequi sint nihil reprehenderit dolor beatae ea dolores neque\\nfugiat blanditiis voluptate porro vel nihil molestiae ut reiciendis\\nqui aperiam non debitis possimus qui neque nisi nulla\",\"category\":\"otro\",\"priority\":\"media\",\"status\":\"pendiente\",\"createdAt\":\"\",\"updatedAt\":\"\",\"sync\":\"synced\"},{\"id\":\"remote-3\",\"remoteId\":\"3\",\"title\":\"ea molestias quasi exercitationem repellat qui ipsa sit aut\",\"description\":\"et iusto sed quo iure\\nvoluptatem occaecati omnis eligendi aut ad\\nvoluptatem doloribus vel accusantium quis pariatur\\nmolestiae porro eius odio et labore et velit aut\",\"category\":\"otro\",\"priority\":\"media\",\"status\":\"pendiente\",\"createdAt\":\"\",\"updatedAt\":\"\",\"sync\":\"synced\"},{\"id\":\"remote-4\",\"remoteId\":\"4\",\"title\":\"eum et est occaecati\",\"description\":\"ullam et saepe reiciendis voluptatem adipisci\\nsit amet autem assumenda provident rerum culpa\\nquis hic commodi nesciunt rem tenetur doloremque ipsam iure\\nquis sunt voluptatem rerum illo velit\",\"category\":\"otro\",\"priority\":\"media\",\"status\":\"pendiente\",\"createdAt\":\"\",\"updatedAt\":\"\",\"sync\":\"synced\"},{\"id\":\"remote-5\",\"remoteId\":\"5\",\"title\":\"nesciunt quas odio\",\"description\":\"repudiandae veniam quaerat sunt sed\\nalias aut fugiat sit autem sed est\\nvoluptatem omnis possimus esse voluptatibus quis\\nest aut tenetur dolor neque\",\"category\":\"otro\",\"priority\":\"media\",\"status\":\"pendiente\",\"createdAt\":\"\",\"updatedAt\":\"\",\"sync\":\"synced\"},{\"id\":\"remote-6\",\"remoteId\":\"6\",\"title\":\"dolorem eum magni eos aperiam quia\",\"description\":\"ut aspernatur corporis harum nihil quis provident sequi\\nmollitia nobis aliquid molestiae\\nperspiciatis et ea nemo ab reprehenderit accusantium quas\\nvoluptate dolores velit et doloremque molestiae\",\"category\":\"otro\",\"priority\":\"media\",\"status\":\"pendiente\",\"createdAt\":\"\",\"updatedAt\":\"\",\"sync\":\"synced\"},{\"id\":\"remote-7\",\"remoteId\":\"7\",\"title\":\"magnam facilis autem\",\"description\":\"dolore placeat quibusdam ea quo vitae\\nmagni quis enim qui quis quo nemo aut saepe\\nquidem repellat excepturi ut quia\\nsunt ut sequi eos ea sed quas\",\"category\":\"otro\",\"priority\":\"media\",\"status\":\"pendiente\",\"createdAt\":\"\",\"updatedAt\":\"\",\"sync\":\"synced\"},{\"id\":\"remote-8\",\"remoteId\":\"8\",\"title\":\"dolorem dolore est ipsam\",\"description\":\"dignissimos aperiam dolorem qui eum\\nfacilis quibusdam animi sint suscipit qui sint possimus cum\\nquaerat magni maiores excepturi\\nipsam ut commodi dolor voluptatum modi aut vitae\",\"category\":\"otro\",\"priority\":\"media\",\"status\":\"pendiente\",\"createdAt\":\"\",\"updatedAt\":\"\",\"sync\":\"synced\"},{\"id\":\"remote-9\",\"remoteId\":\"9\",\"title\":\"nesciunt iure omnis dolorem tempora et accusantium\",\"description\":\"consectetur animi nesciunt iure dolore\\nenim quia ad\\nveniam autem ut quam aut nobis\\net est aut quod aut provident voluptas autem voluptas\",\"category\":\"otro\",\"priority\":\"media\",\"status\":\"pendiente\",\"createdAt\":\"\",\"updatedAt\":\"\",\"sync\":\"synced\"},{\"id\":\"remote-10\",\"remoteId\":\"10\",\"title\":\"optio molestias id quia eum\",\"description\":\"quo et expedita modi cum officia vel magni\\ndoloribus qui repudiandae\\nvero nisi sit\\nquos veniam quod sed accusamus veritatis
+12-25 20:30:08.614  3266  3266 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 86851029, pluginId: Preferences, methodName: set
+12-25 20:30:08.615  3266  3266 V Capacitor: callback: 86851029, pluginId: Preferences, methodName: set, methodData: {"key":"queue","value":"[]"}
+12-25 20:30:08.616  3266  3266 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 86851030, pluginId: Preferences, methodName: set
+12-25 20:30:08.619  3266  3266 V Capacitor: callback: 86851030, pluginId: Preferences, methodName: set, methodData: {"key":"hidden","value":"[]"}
+12-25 20:30:08.622  3266  3266 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 86851031, pluginId: Preferences, methodName: set
+12-25 20:30:08.628  3266  3266 V Capacitor: callback: 86851031, pluginId: Preferences, methodName: set, methodData: {"key":"lastSync","value":"\"2026-12-25T20:30:08.525Z\""}
+12-25 20:30:09.153  3266  3266 I Capacitor/Console: File:  - Line 333 - Msg: undefined
+12-25 20:30:09.158  3266  3266 I Capacitor/Console: File:  - Line 333 - Msg: undefined
+12-25 20:30:09.217  3266  3266 I Capacitor/Console: File:  - Line 333 - Msg: undefined
+12-25 20:30:09.238  3266  3266 I Capacitor/Console: File:  - Line 333 - Msg: undefined
+12-25 20:30:09.326  3266  3415 D Capacitor: Handling local request: https://localhost/chunk-2DIGANX4.js
+12-25 20:30:09.329  3266  3415 D Capacitor: Handling local request: https://localhost/chunk-L6STKP7L.js
+12-25 20:30:09.334  3266  3415 D Capacitor: Handling local request: https://localhost/chunk-LLNNIGA2.js
+12-25 20:30:09.432  3266  3415 D Capacitor: Handling local request: https://localhost/chunk-SIO5QY3A.js
+12-25 20:30:09.433  3266  3266 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 86851032, pluginId: App, methodName: addListener
+12-25 20:30:09.433  3266  3266 V Capacitor: callback: 86851032, pluginId: App, methodName: addListener, methodData: {"eventName":"backButton"}
+12-25 20:30:09.472  3266  3416 D Capacitor: Handling local request: https://localhost/chunk-W7MSWIML.js
+12-25 20:30:14.219  1431  1530 W .gms.persistent: Long monitor contention with owner CronetInit (4352) at void il.run()(:com.google.android.gms.dynamite_cronetdynamite@231818047@23.18.18 (190800-0):3) waiters=0 in iu org.chromium.net.impl.CronetUrlRequestContext.b(java.lang.String, org.chromium.net.UrlRequest$Callback, java.util.concurrent.Executor, int, java.util.Collection, boolean, boolean, boolean, boolean, int, boolean, int, org.chromium.net.RequestFinishedInfo$Listener, int, long) for 415ms
