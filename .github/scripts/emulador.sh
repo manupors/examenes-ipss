@@ -3,6 +3,9 @@
 set -x
 R=resultados; APP=cl.ipss.georeporte
 foto() { sleep "${2:-2}"; adb exec-out screencap -p > "$R/$1.png"; }
+# El cambio de idioma reinicia la interfaz de Android: se espera a que termine.
+sleep 60
+until [ "$(adb shell getprop sys.boot_completed | tr -d '\r')" = 1 ] && adb shell pm path android > /dev/null; do sleep 3; done
 adb install -r $R/GeoReporte.apk
 adb emu geo fix -70.6452 -33.4591
 adb shell screenrecord --time-limit 170 /sdcard/demo.mp4 &
