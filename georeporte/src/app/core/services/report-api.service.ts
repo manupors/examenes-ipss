@@ -2,6 +2,7 @@ import { HttpClient, HttpParams } from '@angular/common/http';
 import { Injectable, inject } from '@angular/core';
 import { Observable, catchError, map, of, throwError } from 'rxjs';
 import { environment } from '../../../environments/environment';
+import { withExample } from '../data/example-reports';
 import { ApiError } from '../interceptors/http.interceptor';
 import { fromDto, toDto } from '../models/report.mapper';
 import { Report, ReportDto } from '../models/report.model';
@@ -18,7 +19,7 @@ export class ReportApiService {
       .set(this.config.limitParam, limit);
     if (search) params = params.set(this.config.searchParam, search);
     return this.http.get<ReportDto[]>(this.config.url, { params }).pipe(
-      map((items) => items.map(fromDto)),
+      map((items) => items.map((dto) => fromDto(this.config.spanishExamples ? withExample(dto) : dto))),
       // MockAPI responde 404 cuando un filtro no tiene coincidencias.
       catchError((e: ApiError) => (e.status === 404 ? of([]) : throwError(() => e))),
     );

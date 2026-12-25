@@ -41,6 +41,9 @@
             <ion-button slot="end" fill="outline" [href]="mapUrl()!" target="_blank" rel="noopener">Ver mapa</ion-button>
           </ion-item>
         }
+        @if (r.address && !r.location) {
+          <ion-item><ion-label class="ion-text-wrap"><p>Dirección</p>{{ r.address }}</ion-label></ion-item>
+        }
         @if (r.weather; as w) {
           <ion-item><ion-label><p>Clima al registrar</p>{{ w.temperature }} °C, {{ w.condition.toLowerCase() }}</ion-label></ion-item>
         }

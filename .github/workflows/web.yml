@@ -40,6 +40,8 @@ jobs:
           for i in $(seq 60); do curl -sf localhost:8080/api/albumes > /dev/null && break; sleep 2; done
           curl -sN --max-time 40 localhost:8080/api/auditoria/en-vivo > ../resultados/en-vivo.txt &
           sleep 2
+          curl -s localhost:8080/api/albumes > ../resultados/ejemplos.json
+          curl -s localhost:8080/api/albumes/1/laminas/repetidas > ../resultados/ejemplos-repetidas.json
           set -o pipefail
           java -Dfile.encoding=UTF-8 pruebas/Pruebas.java | tee ../resultados/pruebas.log
           curl -s localhost:8080/v3/api-docs > ../resultados/openapi.json

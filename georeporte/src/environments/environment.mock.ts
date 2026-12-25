@@ -8,6 +8,7 @@ const LOCAL: ReportsApiConfig = {
   searchParam: 'title',
   extraParams: { sortBy: 'createdAt', order: 'desc' },
   persistent: true,
+  spanishExamples: false,
 };
 
 export const environment = {

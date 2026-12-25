@@ -24,6 +24,8 @@ Linux o macOS:
 DB_USER=root DB_PASSWORD=su_clave sh mvnw spring-boot:run
 ```
 
+Si la base está vacía, se cargan tres álbumes de ejemplo; con `DATOS_EJEMPLO=false` parte sin datos.
+
 Otras variables: `DB_HOST`, `DB_PORT` y `DB_NAME`. Documentación interactiva: http://localhost:8080/swagger-ui.html
 
 ## Probar
@@ -55,7 +57,7 @@ repository/  Acceso a datos con Spring Data JPA
 model/       Entidades
 dto/         Datos de entrada (con validaciones) y de salida
 exception/   Errores y su traducción a respuestas HTTP
-config/      Auditoría
+config/      Auditoría y datos de ejemplo
 docs/        API.md y esquema.sql
 pruebas/     Pruebas.java
 ```

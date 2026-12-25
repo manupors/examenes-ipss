@@ -34,7 +34,7 @@ La configuración está en `src/environments/environment.ts`.
 
 | Opción | Persistencia | Uso |
 |---|---|---|
-| JSONPlaceholder (por defecto) | No: simula las escrituras | Funciona sin crear cuentas; muestra textos de ejemplo en latín |
+| JSONPlaceholder (por defecto) | No: simula las escrituras | Funciona sin crear cuentas; muestra incidencias de ejemplo en español |
 | MockAPI.io | Sí | Recomendada para la demostración |
 | Servidor local | En memoria | Desarrollo sin internet |
 

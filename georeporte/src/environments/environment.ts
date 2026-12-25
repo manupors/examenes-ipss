@@ -5,7 +5,8 @@ import { ReportsApiConfig } from './reports-api-config';
  *
  * Por defecto usa JSONPlaceholder para que la app funcione sin crear cuentas. Ese servicio
  * responde a GET/POST/PATCH/DELETE, pero NO guarda los cambios (persistent: false): la app
- * conserva entonces la versión local.
+ * conserva entonces la versión local. Como solo entrega textos en latín, se muestran en su lugar
+ * incidencias de ejemplo en español (core/data/example-reports.ts).
  *
  * Para persistencia remota real, cree un recurso "reports" en https://mockapi.io y reemplace
  * `reportsApi` por el bloque MOCKAPI (ver README).
@@ -17,6 +18,7 @@ const JSONPLACEHOLDER: ReportsApiConfig = {
   searchParam: 'q',
   extraParams: {},
   persistent: false,
+  spanishExamples: true,
 };
 
 /*
@@ -27,6 +29,7 @@ const MOCKAPI: ReportsApiConfig = {
   searchParam: 'title',
   extraParams: { sortBy: 'createdAt', order: 'desc' },
   persistent: true,
+  spanishExamples: false,
 };
 */
 
