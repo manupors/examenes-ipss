@@ -1,11 +1,10 @@
-node:internal/process/promises:394
-    triggerUncaughtException(err, true /* fromPromise */);
-    ^
-
-androidDevice.webView: Timeout 30000ms exceeded while waiting for event "webview"
-    at /home/runner/work/examenes-ipss/examenes-ipss/.github/scripts/emulador.cjs:19:36 {
-  log: [],
-  name: 'TimeoutError'
-}
-
-Node.js v22.24.0
+OK lista
+OK permiso GPS
+OK cámara
+OK crear
+OK detalle
+OK sin conexión
+OK reconexión
+OK menú
+OK eliminar
+OK resumen
