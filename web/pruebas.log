@@ -1,0 +1,26 @@
+OK      1. Crear álbum                            201
+OK      2. Rechazar álbum con datos inválidos     400
+OK      3. Rechazar nombre duplicado              409
+OK      4. Listar álbumes con filtro              200
+OK      5. Obtener álbum                          200
+OK      6. Actualizar álbum                       200
+OK      7. Álbum inexistente                      404
+OK      8. Agregar lámina                         201
+OK      9. Rechazar lámina fuera del álbum        422
+OK     10. Cargar listado de láminas              200
+OK     11. Láminas faltantes                      200
+OK     12. Láminas repetidas                      200
+OK     13. Resumen de la colección                200
+OK     14. Listar láminas                         200
+OK     15. Obtener lámina                         200
+OK     16. Actualizar lámina                      200
+OK     17. Restar una copia                       200
+OK     18. Subir foto                             200
+OK     19. Ver foto                               200
+OK     20. Rechazar archivo que no es imagen      422
+OK     21. Eliminar foto                          204
+OK     22. Eliminar lámina                        204
+OK     23. Eliminar álbum                         204
+OK     24. Historial de auditoría                 200
+
+24 pruebas, 0 fallidas. Detalle en /home/runner/work/examenes-ipss/examenes-ipss/albumes/evidencias.html

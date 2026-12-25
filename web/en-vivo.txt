@@ -1,0 +1,54 @@
+:conectado
+
+id:1
+event:cambio
+data:{"id":1,"entidad":"ALBUM","entidadId":1,"accion":"CREAR","usuario":"ana","fecha":"2026-12-25T20:26:52.173904203Z","antes":null,"despues":{"id":1,"nombre":"Mundial 2026 25202651","imagen":"https://ejemplo.cl/portada.jpg","fechaLanzamiento":"2026-05-01","tipoLaminas":"AUTOADHESIVA","totalLaminas":10,"descripcion":"Colección de prueba","creadoEn":"2026-12-25T20:26:52.117593022Z","creadoPor":"ana","actualizadoEn":"2026-12-25T20:26:52.117593022Z","actualizadoPor":"ana"}}
+
+id:2
+event:cambio
+data:{"id":2,"entidad":"ALBUM","entidadId":1,"accion":"ACTUALIZAR","usuario":"ana","fecha":"2026-12-25T20:26:52.359193788Z","antes":{"id":1,"nombre":"Mundial 2026 25202651","imagen":"https://ejemplo.cl/portada.jpg","fechaLanzamiento":"2026-05-01","tipoLaminas":"AUTOADHESIVA","totalLaminas":10,"descripcion":"Colección de prueba","creadoEn":"2026-12-25T20:26:52.117593Z","creadoPor":"ana","actualizadoEn":"2026-12-25T20:26:52.117593Z","actualizadoPor":"ana"},"despues":{"id":1,"nombre":"Mundial 2026 25202651 Chile","imagen":"https://ejemplo.cl/portada.jpg","fechaLanzamiento":"2026-05-01","tipoLaminas":"AUTOADHESIVA","totalLaminas":12,"descripcion":"Colección de prueba","creadoEn":"2026-12-25T20:26:52.117593Z","creadoPor":"ana","actualizadoEn":"2026-12-25T20:26:52.348895861Z","actualizadoPor":"ana"}}
+
+id:3
+event:cambio
+data:{"id":3,"entidad":"LAMINA","entidadId":1,"accion":"CREAR","usuario":"ana","fecha":"2026-12-25T20:26:52.422027398Z","antes":null,"despues":{"id":1,"albumId":1,"numero":1,"nombre":"Copa","tipo":"BRILLANTE","cantidad":1,"repetidas":0,"fotoUrl":null,"creadoEn":"2026-12-25T20:26:52.413954811Z","creadoPor":"ana","actualizadoEn":"2026-12-25T20:26:52.413954811Z","actualizadoPor":"ana"}}
+
+id:4
+event:cambio
+data:{"id":4,"entidad":"LAMINA","entidadId":1,"accion":"ACTUALIZAR","usuario":"ana","fecha":"2026-12-25T20:26:52.497374917Z","antes":{"id":1,"albumId":1,"numero":1,"nombre":"Copa","tipo":"BRILLANTE","cantidad":1,"repetidas":0,"fotoUrl":null,"creadoEn":"2026-12-25T20:26:52.413955Z","creadoPor":"ana","actualizadoEn":"2026-12-25T20:26:52.413955Z","actualizadoPor":"ana"},"despues":{"id":1,"albumId":1,"numero":1,"nombre":"Copa","tipo":"BRILLANTE","cantidad":2,"repetidas":1,"fotoUrl":null,"creadoEn":"2026-12-25T20:26:52.413955Z","creadoPor":"ana","actualizadoEn":"2026-12-25T20:26:52.493967162Z","actualizadoPor":"ana"}}
+
+id:5
+event:cambio
+data:{"id":5,"entidad":"LAMINA","entidadId":2,"accion":"CREAR","usuario":"ana","fecha":"2026-12-25T20:26:52.499626055Z","antes":null,"despues":{"id":2,"albumId":1,"numero":2,"nombre":"Lámina 2","tipo":"NORMAL","cantidad":3,"repetidas":2,"fotoUrl":null,"creadoEn":"2026-12-25T20:26:52.483647063Z","creadoPor":"ana","actualizadoEn":"2026-12-25T20:26:52.483647063Z","actualizadoPor":"ana"}}
+
+id:6
+event:cambio
+data:{"id":6,"entidad":"LAMINA","entidadId":3,"accion":"CREAR","usuario":"ana","fecha":"2026-12-25T20:26:52.501575635Z","antes":null,"despues":{"id":3,"albumId":1,"numero":5,"nombre":"Lámina 5","tipo":"NORMAL","cantidad":2,"repetidas":1,"fotoUrl":null,"creadoEn":"2026-12-25T20:26:52.486518218Z","creadoPor":"ana","actualizadoEn":"2026-12-25T20:26:52.486518218Z","actualizadoPor":"ana"}}
+
+id:7
+event:cambio
+data:{"id":7,"entidad":"LAMINA","entidadId":4,"accion":"CREAR","usuario":"ana","fecha":"2026-12-25T20:26:52.503569118Z","antes":null,"despues":{"id":4,"albumId":1,"numero":7,"nombre":"Lámina 7","tipo":"NORMAL","cantidad":1,"repetidas":0,"fotoUrl":null,"creadoEn":"2026-12-25T20:26:52.490877645Z","creadoPor":"ana","actualizadoEn":"2026-12-25T20:26:52.490877645Z","actualizadoPor":"ana"}}
+
+id:8
+event:cambio
+data:{"id":8,"entidad":"LAMINA","entidadId":1,"accion":"ACTUALIZAR","usuario":"ana","fecha":"2026-12-25T20:26:52.665716654Z","antes":{"id":1,"albumId":1,"numero":1,"nombre":"Copa","tipo":"BRILLANTE","cantidad":2,"repetidas":1,"fotoUrl":null,"creadoEn":"2026-12-25T20:26:52.413955Z","creadoPor":"ana","actualizadoEn":"2026-12-25T20:26:52.493967Z","actualizadoPor":"ana"},"despues":{"id":1,"albumId":1,"numero":1,"nombre":"Copa dorada","tipo":"ESPECIAL","cantidad":2,"repetidas":1,"fotoUrl":null,"creadoEn":"2026-12-25T20:26:52.413955Z","creadoPor":"ana","actualizadoEn":"2026-12-25T20:26:52.661142743Z","actualizadoPor":"ana"}}
+
+id:9
+event:cambio
+data:{"id":9,"entidad":"LAMINA","entidadId":1,"accion":"ACTUALIZAR","usuario":"ana","fecha":"2026-12-25T20:26:52.700187749Z","antes":{"id":1,"albumId":1,"numero":1,"nombre":"Copa dorada","tipo":"ESPECIAL","cantidad":2,"repetidas":1,"fotoUrl":null,"creadoEn":"2026-12-25T20:26:52.413955Z","creadoPor":"ana","actualizadoEn":"2026-12-25T20:26:52.661143Z","actualizadoPor":"ana"},"despues":{"id":1,"albumId":1,"numero":1,"nombre":"Copa dorada","tipo":"ESPECIAL","cantidad":1,"repetidas":0,"fotoUrl":null,"creadoEn":"2026-12-25T20:26:52.413955Z","creadoPor":"ana","actualizadoEn":"2026-12-25T20:26:52.696866987Z","actualizadoPor":"ana"}}
+
+id:10
+event:cambio
+data:{"id":10,"entidad":"LAMINA","entidadId":1,"accion":"ACTUALIZAR","usuario":"ana","fecha":"2026-12-25T20:26:52.951163729Z","antes":{"id":1,"albumId":1,"numero":1,"nombre":"Copa dorada","tipo":"ESPECIAL","cantidad":1,"repetidas":0,"fotoUrl":null,"creadoEn":"2026-12-25T20:26:52.413955Z","creadoPor":"ana","actualizadoEn":"2026-12-25T20:26:52.696867Z","actualizadoPor":"ana"},"despues":{"id":1,"albumId":1,"numero":1,"nombre":"Copa dorada","tipo":"ESPECIAL","cantidad":1,"repetidas":0,"fotoUrl":"/api/laminas/1/foto","creadoEn":"2026-12-25T20:26:52.413955Z","creadoPor":"ana","actualizadoEn":"2026-12-25T20:26:52.942235381Z","actualizadoPor":"ana"}}
+
+id:11
+event:cambio
+data:{"id":11,"entidad":"LAMINA","entidadId":1,"accion":"ACTUALIZAR","usuario":"ana","fecha":"2026-12-25T20:26:53.000631405Z","antes":{"id":1,"albumId":1,"numero":1,"nombre":"Copa dorada","tipo":"ESPECIAL","cantidad":1,"repetidas":0,"fotoUrl":"/api/laminas/1/foto","creadoEn":"2026-12-25T20:26:52.413955Z","creadoPor":"ana","actualizadoEn":"2026-12-25T20:26:52.942235Z","actualizadoPor":"ana"},"despues":{"id":1,"albumId":1,"numero":1,"nombre":"Copa dorada","tipo":"ESPECIAL","cantidad":1,"repetidas":0,"fotoUrl":null,"creadoEn":"2026-12-25T20:26:52.413955Z","creadoPor":"ana","actualizadoEn":"2026-12-25T20:26:52.995454639Z","actualizadoPor":"ana"}}
+
+id:12
+event:cambio
+data:{"id":12,"entidad":"LAMINA","entidadId":1,"accion":"ELIMINAR","usuario":"ana","fecha":"2026-12-25T20:26:53.014565449Z","antes":{"id":1,"albumId":1,"numero":1,"nombre":"Copa dorada","tipo":"ESPECIAL","cantidad":1,"repetidas":0,"fotoUrl":null,"creadoEn":"2026-12-25T20:26:52.413955Z","creadoPor":"ana","actualizadoEn":"2026-12-25T20:26:52.995455Z","actualizadoPor":"ana"},"despues":null}
+
+id:13
+event:cambio
+data:{"id":13,"entidad":"ALBUM","entidadId":1,"accion":"ELIMINAR","usuario":"ana","fecha":"2026-12-25T20:26:53.046234680Z","antes":{"id":1,"nombre":"Mundial 2026 25202651 Chile","imagen":"https://ejemplo.cl/portada.jpg","fechaLanzamiento":"2026-05-01","tipoLaminas":"AUTOADHESIVA","totalLaminas":12,"descripcion":"Colección de prueba","creadoEn":"2026-12-25T20:26:52.117593Z","creadoPor":"ana","actualizadoEn":"2026-12-25T20:26:52.348896Z","actualizadoPor":"ana"},"despues":null}
+

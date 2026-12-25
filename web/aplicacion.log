@@ -1,0 +1,43 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.6)
+
+2026-12-25T20:26:41.581Z  INFO 3480 --- [albumes] [           main] cl.ipss.albumes.AlbumesApplication       : Starting AlbumesApplication v1.0.0 using Java 17.0.21.1 with PID 3480 (/home/runner/work/examenes-ipss/examenes-ipss/albumes/target/albumes-1.0.0.jar started by runner in /home/runner/work/examenes-ipss/examenes-ipss/albumes)
+2026-12-25T20:26:41.584Z  INFO 3480 --- [albumes] [           main] cl.ipss.albumes.AlbumesApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-12-25T20:26:42.722Z  INFO 3480 --- [albumes] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-25T20:26:42.792Z  INFO 3480 --- [albumes] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 61 ms. Found 4 JPA repository interfaces.
+2026-12-25T20:26:43.512Z  INFO 3480 --- [albumes] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-12-25T20:26:43.524Z  INFO 3480 --- [albumes] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-25T20:26:43.524Z  INFO 3480 --- [albumes] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
+2026-12-25T20:26:43.550Z  INFO 3480 --- [albumes] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-25T20:26:43.551Z  INFO 3480 --- [albumes] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1906 ms
+2026-12-25T20:26:43.715Z  INFO 3480 --- [albumes] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-25T20:26:43.777Z  INFO 3480 --- [albumes] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.29.Final
+2026-12-25T20:26:43.811Z  INFO 3480 --- [albumes] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-25T20:26:44.073Z  INFO 3480 --- [albumes] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-25T20:26:44.098Z  INFO 3480 --- [albumes] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-25T20:26:44.666Z  INFO 3480 --- [albumes] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6f65aa58
+2026-12-25T20:26:44.668Z  INFO 3480 --- [albumes] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-25T20:26:44.777Z  INFO 3480 --- [albumes] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.46
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-25T20:26:45.890Z  INFO 3480 --- [albumes] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-25T20:26:46.022Z  INFO 3480 --- [albumes] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-25T20:26:46.416Z  INFO 3480 --- [albumes] [           main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-25T20:26:47.615Z  INFO 3480 --- [albumes] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-12-25T20:26:47.636Z  INFO 3480 --- [albumes] [           main] cl.ipss.albumes.AlbumesApplication       : Started AlbumesApplication in 6.57 seconds (process running for 7.145)
+2026-12-25T20:26:48.618Z  INFO 3480 --- [albumes] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-25T20:26:48.618Z  INFO 3480 --- [albumes] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-25T20:26:48.620Z  INFO 3480 --- [albumes] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-12-25T20:26:53.839Z  INFO 3480 --- [albumes] [nio-8080-exec-9] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 432 ms

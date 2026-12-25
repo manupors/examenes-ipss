@@ -1,0 +1,331 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><title>Evidencias de pruebas</title>
+<style>body{font:14px Arial,sans-serif;width:1240px;margin:20px auto;color:#1c2733}
+.grilla{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;align-items:start;margin-bottom:60px}
+section{border:1px solid #cfd6dd;border-top:4px solid #2e7d4f;padding:8px 12px;min-width:0}
+section.falla{border-top-color:#b3261e}p{margin:4px 0;overflow-wrap:anywhere}
+h3{font-size:12px;margin:6px 0 3px}h3.titulo{font-size:15px}
+pre{background:#f3f5f7;padding:7px;margin:0;white-space:pre-wrap;font-size:12px;overflow-wrap:anywhere}</style>
+<h1>Evidencias de pruebas</h1><p>25-12-2026 20:26. Servidor http://localhost:8080. 24 pruebas, 0 fallidas.</p>
+<h2 class="bloque">Bloque 1</h2><div class="grilla"><section class="ok"><h3 class="titulo">1. Crear álbum</h3><p><b>POST /api/albumes</b> esperado 201, obtenido <b>201</b> (correcta)</p>
+<h3>Request</h3><pre>{
+  "nombre": "Mundial 2026 25202651",
+  "imagen": "https://ejemplo.cl/portada.jpg",
+  "fechaLanzamiento": "2026-05-01",
+  "tipoLaminas": "AUTOADHESIVA",
+  "totalLaminas": 10,
+  "descripcion": "Colección de prueba"
+}</pre><h3>Response</h3><pre>{
+  "id": 1,
+  "nombre": "Mundial 2026 25202651",
+  "imagen": "https://ejemplo.cl/portada.jpg",
+  "fechaLanzamiento": "2026-05-01",
+  "tipoLaminas": "AUTOADHESIVA",
+  "totalLaminas": 10,
+  "descripcion": "Colección de prueba",
+  "creadoEn": "2026-12-25T20:26:52.117593022Z",
+  "creadoPor": "ana",
+  "actualizadoEn": "2026-12-25T20:26:52.117593022Z",
+  "actualizadoPor": "ana"
+}</pre></section>
+<section class="ok"><h3 class="titulo">2. Rechazar álbum con datos inválidos</h3><p><b>POST /api/albumes</b> esperado 400, obtenido <b>400</b> (correcta)</p>
+<h3>Request</h3><pre>{
+  "nombre": "",
+  "totalLaminas": 0
+}</pre><h3>Response</h3><pre>{
+  "type": "about:blank",
+  "title": "Datos inválidos",
+  "status": 400,
+  "detail": "Revise los campos indicados.",
+  "instance": "/api/albumes",
+  "errores": {
+    "fechaLanzamiento": "La fecha de lanzamiento es obligatoria",
+    "nombre": "El nombre es obligatorio",
+    "tipoLaminas": "El tipo de láminas es obligatorio",
+    "totalLaminas": "El álbum debe tener al menos 1 lámina"
+  }
+}</pre></section>
+<section class="ok"><h3 class="titulo">3. Rechazar nombre duplicado</h3><p><b>POST /api/albumes</b> esperado 409, obtenido <b>409</b> (correcta)</p>
+<h3>Request</h3><pre>{
+  "nombre": "Mundial 2026 25202651",
+  "imagen": "https://ejemplo.cl/portada.jpg",
+  "fechaLanzamiento": "2026-05-01",
+  "tipoLaminas": "AUTOADHESIVA",
+  "totalLaminas": 10,
+  "descripcion": "Colección de prueba"
+}</pre><h3>Response</h3><pre>{
+  "type": "about:blank",
+  "title": "Dato duplicado",
+  "status": 409,
+  "detail": "Ya existe un álbum llamado 'Mundial 2026 25202651'.",
+  "instance": "/api/albumes"
+}</pre></section>
+<section class="ok"><h3 class="titulo">4. Listar álbumes con filtro</h3><p><b>GET /api/albumes?nombre=mundial&amp;size=5</b> esperado 200, obtenido <b>200</b> (correcta)</p>
+<h3>Response</h3><pre>{
+  "contenido": [
+    {
+      "id": 1,
+      "nombre": "Mundial 2026 25202651",
+      "imagen": "https://ejemplo.cl/portada.jpg",
+      "fechaLanzamiento": "2026-05-01",
+      "tipoLaminas": "AUTOADHESIVA",
+      "totalLaminas": 10,
+      "descripcion": "Colección de prueba",
+      "creadoEn": "2026-12-25T20:26:52.117593Z",
+      "creadoPor": "ana",
+      "actualizadoEn": "2026-12-25T20:26:52.117593Z",
+(8 líneas más)</pre></section>
+<section class="ok"><h3 class="titulo">5. Obtener álbum</h3><p><b>GET /api/albumes/1</b> esperado 200, obtenido <b>200</b> (correcta)</p>
+<h3>Response</h3><pre>{
+  "id": 1,
+  "nombre": "Mundial 2026 25202651",
+  "imagen": "https://ejemplo.cl/portada.jpg",
+  "fechaLanzamiento": "2026-05-01",
+  "tipoLaminas": "AUTOADHESIVA",
+  "totalLaminas": 10,
+  "descripcion": "Colección de prueba",
+  "creadoEn": "2026-12-25T20:26:52.117593Z",
+  "creadoPor": "ana",
+  "actualizadoEn": "2026-12-25T20:26:52.117593Z",
+  "actualizadoPor": "ana"
+}</pre></section>
+<section class="ok"><h3 class="titulo">6. Actualizar álbum</h3><p><b>PUT /api/albumes/1</b> esperado 200, obtenido <b>200</b> (correcta)</p>
+<h3>Request</h3><pre>{
+  "nombre": "Mundial 2026 25202651 Chile",
+  "imagen": "https://ejemplo.cl/portada.jpg",
+  "fechaLanzamiento": "2026-05-01",
+  "tipoLaminas": "AUTOADHESIVA",
+  "totalLaminas": 12,
+  "descripcion": "Colección de prueba"
+}</pre><h3>Response</h3><pre>{
+  "id": 1,
+  "nombre": "Mundial 2026 25202651 Chile",
+  "imagen": "https://ejemplo.cl/portada.jpg",
+  "fechaLanzamiento": "2026-05-01",
+  "tipoLaminas": "AUTOADHESIVA",
+  "totalLaminas": 12,
+  "descripcion": "Colección de prueba",
+  "creadoEn": "2026-12-25T20:26:52.117593Z",
+  "creadoPor": "ana",
+  "actualizadoEn": "2026-12-25T20:26:52.348895861Z",
+  "actualizadoPor": "ana"
+}</pre></section>
+</div><h2 class="bloque">Bloque 2</h2><div class="grilla"><section class="ok"><h3 class="titulo">7. Álbum inexistente</h3><p><b>GET /api/albumes/999999</b> esperado 404, obtenido <b>404</b> (correcta)</p>
+<h3>Response</h3><pre>{
+  "type": "about:blank",
+  "title": "Recurso no encontrado",
+  "status": 404,
+  "detail": "No existe el álbum con id 999999.",
+  "instance": "/api/albumes/999999"
+}</pre></section>
+<section class="ok"><h3 class="titulo">8. Agregar lámina</h3><p><b>POST /api/albumes/1/laminas</b> esperado 201, obtenido <b>201</b> (correcta)</p>
+<h3>Request</h3><pre>{
+  "numero": 1,
+  "nombre": "Copa",
+  "tipo": "BRILLANTE",
+  "cantidad": 1
+}</pre><h3>Response</h3><pre>{
+  "id": 1,
+  "albumId": 1,
+  "numero": 1,
+  "nombre": "Copa",
+  "tipo": "BRILLANTE",
+  "cantidad": 1,
+  "repetidas": 0,
+  "fotoUrl": null,
+  "creadoEn": "2026-12-25T20:26:52.413954811Z",
+  "creadoPor": "ana",
+  "actualizadoEn": "2026-12-25T20:26:52.413954811Z",
+  "actualizadoPor": "ana"
+(1 líneas más)</pre></section>
+<section class="ok"><h3 class="titulo">9. Rechazar lámina fuera del álbum</h3><p><b>POST /api/albumes/1/laminas</b> esperado 422, obtenido <b>422</b> (correcta)</p>
+<h3>Request</h3><pre>{
+  "numero": 50
+}</pre><h3>Response</h3><pre>{
+  "type": "about:blank",
+  "title": "Regla de negocio",
+  "status": 422,
+  "detail": "La lámina 50 no existe: el álbum tiene 12 láminas.",
+  "instance": "/api/albumes/1/laminas"
+}</pre></section>
+<section class="ok"><h3 class="titulo">10. Cargar listado de láminas</h3><p><b>POST /api/albumes/1/laminas/lote</b> esperado 200, obtenido <b>200</b> (correcta)</p>
+<h3>Request</h3><pre>{
+  "laminas": [
+    {
+      "numero": 1
+    },
+    {
+      "numero": 2,
+      "cantidad": 3
+    },
+    {
+      "numero": 5
+    },
+    {
+(7 líneas más)</pre><h3>Response</h3><pre>{
+  "recibidas": 5,
+  "creadas": 3,
+  "actualizadas": 1,
+  "laminas": [
+    {
+      "id": 1,
+      "albumId": 1,
+      "numero": 1,
+      "nombre": "Copa",
+      "tipo": "BRILLANTE",
+      "cantidad": 2,
+      "repetidas": 1,
+(50 líneas más)</pre></section>
+<section class="ok"><h3 class="titulo">11. Láminas faltantes</h3><p><b>GET /api/albumes/1/laminas/faltantes</b> esperado 200, obtenido <b>200</b> (correcta)</p>
+<h3>Response</h3><pre>{
+  "albumId": 1,
+  "album": "Mundial 2026 25202651 Chile",
+  "totalLaminas": 12,
+  "cantidadFaltantes": 8,
+  "laminas": [
+    {
+      "numero": 3,
+      "nombre": null
+    },
+    {
+      "numero": 4,
+      "nombre": null
+(27 líneas más)</pre></section>
+<section class="ok"><h3 class="titulo">12. Láminas repetidas</h3><p><b>GET /api/albumes/1/laminas/repetidas</b> esperado 200, obtenido <b>200</b> (correcta)</p>
+<h3>Response</h3><pre>{
+  "albumId": 1,
+  "album": "Mundial 2026 25202651 Chile",
+  "totalRepetidas": 4,
+  "laminas": [
+    {
+      "laminaId": 1,
+      "numero": 1,
+      "nombre": "Copa",
+      "tipo": "BRILLANTE",
+      "cantidad": 2,
+      "repetidas": 1
+    },
+(18 líneas más)</pre></section>
+</div><h2 class="bloque">Bloque 3</h2><div class="grilla"><section class="ok"><h3 class="titulo">13. Resumen de la colección</h3><p><b>GET /api/albumes/1/resumen</b> esperado 200, obtenido <b>200</b> (correcta)</p>
+<h3>Response</h3><pre>{
+  "albumId": 1,
+  "album": "Mundial 2026 25202651 Chile",
+  "totalLaminas": 12,
+  "obtenidas": 4,
+  "faltantes": 8,
+  "repetidas": 4,
+  "porcentaje": 33.3
+}</pre></section>
+<section class="ok"><h3 class="titulo">14. Listar láminas</h3><p><b>GET /api/albumes/1/laminas?size=2</b> esperado 200, obtenido <b>200</b> (correcta)</p>
+<h3>Response</h3><pre>{
+  "contenido": [
+    {
+      "id": 1,
+      "albumId": 1,
+      "numero": 1,
+      "nombre": "Copa",
+      "tipo": "BRILLANTE",
+      "cantidad": 2,
+      "repetidas": 1,
+      "fotoUrl": null,
+      "creadoEn": "2026-12-25T20:26:52.413955Z",
+      "creadoPor": "ana",
+(23 líneas más)</pre></section>
+<section class="ok"><h3 class="titulo">15. Obtener lámina</h3><p><b>GET /api/laminas/1</b> esperado 200, obtenido <b>200</b> (correcta)</p>
+<h3>Response</h3><pre>{
+  "id": 1,
+  "albumId": 1,
+  "numero": 1,
+  "nombre": "Copa",
+  "tipo": "BRILLANTE",
+  "cantidad": 2,
+  "repetidas": 1,
+  "fotoUrl": null,
+  "creadoEn": "2026-12-25T20:26:52.413955Z",
+  "creadoPor": "ana",
+  "actualizadoEn": "2026-12-25T20:26:52.493967Z",
+  "actualizadoPor": "ana"
+(1 líneas más)</pre></section>
+<section class="ok"><h3 class="titulo">16. Actualizar lámina</h3><p><b>PUT /api/laminas/1</b> esperado 200, obtenido <b>200</b> (correcta)</p>
+<h3>Request</h3><pre>{
+  "numero": 1,
+  "nombre": "Copa dorada",
+  "tipo": "ESPECIAL",
+  "cantidad": 2
+}</pre><h3>Response</h3><pre>{
+  "id": 1,
+  "albumId": 1,
+  "numero": 1,
+  "nombre": "Copa dorada",
+  "tipo": "ESPECIAL",
+  "cantidad": 2,
+  "repetidas": 1,
+  "fotoUrl": null,
+  "creadoEn": "2026-12-25T20:26:52.413955Z",
+  "creadoPor": "ana",
+  "actualizadoEn": "2026-12-25T20:26:52.661142743Z",
+  "actualizadoPor": "ana"
+(1 líneas más)</pre></section>
+<section class="ok"><h3 class="titulo">17. Restar una copia</h3><p><b>PATCH /api/laminas/1/cantidad</b> esperado 200, obtenido <b>200</b> (correcta)</p>
+<h3>Request</h3><pre>{
+  "variacion": -1
+}</pre><h3>Response</h3><pre>{
+  "id": 1,
+  "albumId": 1,
+  "numero": 1,
+  "nombre": "Copa dorada",
+  "tipo": "ESPECIAL",
+  "cantidad": 1,
+  "repetidas": 0,
+  "fotoUrl": null,
+  "creadoEn": "2026-12-25T20:26:52.413955Z",
+  "creadoPor": "ana",
+  "actualizadoEn": "2026-12-25T20:26:52.696866987Z",
+  "actualizadoPor": "ana"
+(1 líneas más)</pre></section>
+<section class="ok"><h3 class="titulo">18. Subir foto</h3><p><b>PUT /api/laminas/1/foto</b> esperado 200, obtenido <b>200</b> (correcta)</p>
+<h3>Request</h3><pre>(archivo foto.png, 4974 bytes)</pre><h3>Response</h3><pre>{
+  "id": 1,
+  "albumId": 1,
+  "numero": 1,
+  "nombre": "Copa dorada",
+  "tipo": "ESPECIAL",
+  "cantidad": 1,
+  "repetidas": 0,
+  "fotoUrl": "/api/laminas/1/foto",
+  "creadoEn": "2026-12-25T20:26:52.413955Z",
+  "creadoPor": "ana",
+  "actualizadoEn": "2026-12-25T20:26:52.942235381Z",
+  "actualizadoPor": "ana"
+(1 líneas más)</pre></section>
+</div><h2 class="bloque">Bloque 4</h2><div class="grilla"><section class="ok"><h3 class="titulo">19. Ver foto</h3><p><b>GET /api/laminas/1/foto</b> esperado 200, obtenido <b>200</b> (correcta)</p>
+<h3>Response</h3><pre>(imagen, 4974 bytes)</pre></section>
+<section class="ok"><h3 class="titulo">20. Rechazar archivo que no es imagen</h3><p><b>PUT /api/laminas/1/foto</b> esperado 422, obtenido <b>422</b> (correcta)</p>
+<h3>Request</h3><pre>(archivo foto.png, 5 bytes)</pre><h3>Response</h3><pre>{
+  "type": "about:blank",
+  "title": "Regla de negocio",
+  "status": 422,
+  "detail": "La foto debe ser una imagen JPG, PNG o WEBP.",
+  "instance": "/api/laminas/1/foto"
+}</pre></section>
+<section class="ok"><h3 class="titulo">21. Eliminar foto</h3><p><b>DELETE /api/laminas/1/foto</b> esperado 204, obtenido <b>204</b> (correcta)</p>
+<h3>Response</h3><pre>(sin contenido)</pre></section>
+<section class="ok"><h3 class="titulo">22. Eliminar lámina</h3><p><b>DELETE /api/laminas/1</b> esperado 204, obtenido <b>204</b> (correcta)</p>
+<h3>Response</h3><pre>(sin contenido)</pre></section>
+<section class="ok"><h3 class="titulo">23. Eliminar álbum</h3><p><b>DELETE /api/albumes/1</b> esperado 204, obtenido <b>204</b> (correcta)</p>
+<h3>Response</h3><pre>(sin contenido)</pre></section>
+<section class="ok"><h3 class="titulo">24. Historial de auditoría</h3><p><b>GET /api/auditoria?size=3</b> esperado 200, obtenido <b>200</b> (correcta)</p>
+<h3>Response</h3><pre>{
+  "contenido": [
+    {
+      "id": 13,
+      "entidad": "ALBUM",
+      "entidadId": 1,
+      "accion": "ELIMINAR",
+      "usuario": "ana",
+      "fecha": "2026-12-25T20:26:53.046235Z",
+      "antes": {
+        "id": 1,
+        "nombre": "Mundial 2026 25202651 Chile",
+        "imagen": "https://ejemplo.cl/portada.jpg",
+(76 líneas más)</pre></section>
+</div></html>
