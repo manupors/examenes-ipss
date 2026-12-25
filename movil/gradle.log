@@ -22,18 +22,18 @@ WARNING: Using flatDir should be avoided because it doesn't support any meta-dat
 > Task :app:preBuild UP-TO-DATE
 > Task :app:preDebugBuild UP-TO-DATE
 > Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
-> Task :app:javaPreCompileDebug
 > Task :capacitor-android:preBuild UP-TO-DATE
 > Task :capacitor-android:preDebugBuild UP-TO-DATE
+> Task :capacitor-android:writeDebugAarMetadata
+> Task :app:javaPreCompileDebug
 > Task :capacitor-app:preBuild UP-TO-DATE
 > Task :capacitor-app:preDebugBuild UP-TO-DATE
-> Task :capacitor-android:writeDebugAarMetadata
-> Task :capacitor-app:writeDebugAarMetadata
 > Task :capacitor-camera:preBuild UP-TO-DATE
 > Task :capacitor-camera:preDebugBuild UP-TO-DATE
+> Task :capacitor-app:writeDebugAarMetadata
 > Task :capacitor-cordova-android-plugins:preBuild UP-TO-DATE
-> Task :capacitor-camera:writeDebugAarMetadata
 > Task :capacitor-cordova-android-plugins:preDebugBuild UP-TO-DATE
+> Task :capacitor-camera:writeDebugAarMetadata
 > Task :capacitor-geolocation:preBuild UP-TO-DATE
 > Task :capacitor-geolocation:preDebugBuild UP-TO-DATE
 > Task :capacitor-cordova-android-plugins:writeDebugAarMetadata
@@ -43,16 +43,16 @@ WARNING: Using flatDir should be avoided because it doesn't support any meta-dat
 > Task :capacitor-network:preBuild UP-TO-DATE
 > Task :capacitor-network:preDebugBuild UP-TO-DATE
 > Task :capacitor-haptics:writeDebugAarMetadata
-> Task :capacitor-network:writeDebugAarMetadata
 > Task :capacitor-preferences:preBuild UP-TO-DATE
 > Task :capacitor-preferences:preDebugBuild UP-TO-DATE
-> Task :capacitor-status-bar:preBuild UP-TO-DATE
 > Task :capacitor-preferences:writeDebugAarMetadata
+> Task :capacitor-network:writeDebugAarMetadata
+> Task :capacitor-status-bar:preBuild UP-TO-DATE
 > Task :capacitor-status-bar:preDebugBuild UP-TO-DATE
 > Task :capacitor-status-bar:writeDebugAarMetadata
 > Task :app:generateDebugResValues
-> Task :app:checkDebugAarMetadata
 > Task :capacitor-android:generateDebugResValues
+> Task :app:checkDebugAarMetadata
 > Task :capacitor-android:generateDebugResources
 > Task :capacitor-android:packageDebugResources
 > Task :capacitor-app:generateDebugResValues
@@ -86,10 +86,10 @@ WARNING: Using flatDir should be avoided because it doesn't support any meta-dat
 > Task :app:extractDeepLinksDebug
 > Task :capacitor-android:extractDeepLinksDebug
 > Task :capacitor-app:extractDeepLinksDebug
-> Task :capacitor-app:processDebugManifest
-> Task :capacitor-camera:extractDeepLinksDebug
 > Task :app:parseDebugLocalResources
 > Task :capacitor-android:processDebugManifest
+> Task :capacitor-camera:extractDeepLinksDebug
+> Task :capacitor-app:processDebugManifest
 > Task :capacitor-cordova-android-plugins:extractDeepLinksDebug
 > Task :capacitor-camera:processDebugManifest
 > Task :capacitor-geolocation:extractDeepLinksDebug
@@ -108,48 +108,49 @@ WARNING: Using flatDir should be avoided because it doesn't support any meta-dat
 > Task :app:processDebugMainManifest
 > Task :app:processDebugManifest
 > Task :app:processDebugManifestForPackage
-> Task :capacitor-android:parseDebugLocalResources
 > Task :capacitor-app:compileDebugLibraryResources
-> Task :capacitor-app:parseDebugLocalResources
+> Task :capacitor-android:parseDebugLocalResources
 > Task :capacitor-camera:compileDebugLibraryResources
+> Task :capacitor-app:parseDebugLocalResources
 > Task :capacitor-camera:parseDebugLocalResources
 > Task :capacitor-cordova-android-plugins:compileDebugLibraryResources
-> Task :capacitor-cordova-android-plugins:parseDebugLocalResources
 > Task :capacitor-camera:generateDebugRFile
+> Task :capacitor-cordova-android-plugins:parseDebugLocalResources
 > Task :capacitor-app:generateDebugRFile
 > Task :capacitor-android:generateDebugRFile
 > Task :capacitor-geolocation:compileDebugLibraryResources
+> Task :capacitor-cordova-android-plugins:generateDebugRFile
 > Task :capacitor-geolocation:parseDebugLocalResources
 > Task :capacitor-haptics:compileDebugLibraryResources
-> Task :capacitor-cordova-android-plugins:generateDebugRFile
-> Task :capacitor-haptics:parseDebugLocalResources
 > Task :capacitor-geolocation:generateDebugRFile
+> Task :capacitor-haptics:parseDebugLocalResources
 > Task :capacitor-haptics:generateDebugRFile
 > Task :capacitor-network:compileDebugLibraryResources
-> Task :capacitor-preferences:compileDebugLibraryResources
 > Task :capacitor-network:parseDebugLocalResources
-> Task :capacitor-preferences:parseDebugLocalResources
+> Task :capacitor-preferences:compileDebugLibraryResources
 > Task :capacitor-network:generateDebugRFile
-> Task :capacitor-preferences:generateDebugRFile
 > Task :capacitor-status-bar:compileDebugLibraryResources
-> Task :capacitor-android:javaPreCompileDebug
-> Task :capacitor-app:javaPreCompileDebug
+> Task :capacitor-preferences:parseDebugLocalResources
 > Task :capacitor-status-bar:parseDebugLocalResources
-> Task :capacitor-camera:javaPreCompileDebug
+> Task :capacitor-app:javaPreCompileDebug
+> Task :capacitor-android:javaPreCompileDebug
+> Task :capacitor-preferences:generateDebugRFile
 > Task :capacitor-status-bar:generateDebugRFile
 
 > Task :capacitor-android:compileDebugJavaWithJavac
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 
-> Task :capacitor-geolocation:checkKotlinGradlePluginConfigurationErrors
+> Task :capacitor-camera:javaPreCompileDebug
 > Task :capacitor-cordova-android-plugins:javaPreCompileDebug
-> Task :capacitor-geolocation:javaPreCompileDebug
+> Task :capacitor-geolocation:checkKotlinGradlePluginConfigurationErrors
 > Task :capacitor-cordova-android-plugins:compileDebugJavaWithJavac NO-SOURCE
 > Task :capacitor-cordova-android-plugins:bundleLibCompileToJarDebug
-> Task :capacitor-android:bundleLibCompileToJarDebug
+> Task :capacitor-geolocation:javaPreCompileDebug
 > Task :capacitor-haptics:javaPreCompileDebug
+> Task :capacitor-android:bundleLibCompileToJarDebug
 > Task :capacitor-network:javaPreCompileDebug
+> Task :capacitor-preferences:javaPreCompileDebug
 > Task :capacitor-app:compileDebugJavaWithJavac
 > Task :capacitor-app:bundleLibCompileToJarDebug
 > Task :app:processDebugResources
@@ -163,11 +164,10 @@ Note: Recompile with -Xlint:unchecked for details.
 > Task :capacitor-haptics:bundleLibCompileToJarDebug
 > Task :capacitor-network:compileDebugJavaWithJavac
 > Task :capacitor-network:bundleLibCompileToJarDebug
-> Task :capacitor-preferences:javaPreCompileDebug
-> Task :capacitor-status-bar:javaPreCompileDebug
-> Task :app:mergeDebugShaders
 > Task :capacitor-preferences:compileDebugJavaWithJavac
 > Task :capacitor-preferences:bundleLibCompileToJarDebug
+> Task :capacitor-status-bar:javaPreCompileDebug
+> Task :app:mergeDebugShaders
 
 > Task :capacitor-status-bar:compileDebugJavaWithJavac
 Note: /home/runner/work/examenes-ipss/examenes-ipss/georeporte/node_modules/@capacitor/status-bar/android/src/main/java/com/capacitorjs/plugins/statusbar/StatusBar.java uses or overrides a deprecated API.
@@ -214,8 +214,8 @@ Note: Recompile with -Xlint:deprecation for details.
 > Task :capacitor-status-bar:packageDebugAssets
 > Task :app:mergeDebugAssets
 > Task :capacitor-app:bundleLibRuntimeToJarDebug
-> Task :capacitor-camera:bundleLibRuntimeToJarDebug
 > Task :capacitor-android:bundleLibRuntimeToJarDebug
+> Task :capacitor-camera:bundleLibRuntimeToJarDebug
 > Task :app:compressDebugAssets
 > Task :capacitor-haptics:bundleLibRuntimeToJarDebug
 > Task :capacitor-network:bundleLibRuntimeToJarDebug
@@ -233,8 +233,9 @@ Note: Recompile with -Xlint:deprecation for details.
 > Task :capacitor-preferences:processDebugJavaRes NO-SOURCE
 > Task :capacitor-status-bar:processDebugJavaRes NO-SOURCE
 > Task :app:mergeDebugJniLibFolders
-> Task :app:checkDebugDuplicateClasses
 > Task :capacitor-android:mergeDebugJniLibFolders
+> Task :app:checkDebugDuplicateClasses
+> Task :capacitor-android:mergeDebugNativeLibs NO-SOURCE
 
 > Task :app:mergeExtDexDebug
 WARNING: /home/runner/.gradle/caches/8.11.1/transforms/d253a2d6e9532956024d3ef1050820cc/transformed/play-services-location-21.3.0-runtime.jar: D8: The companion object Companion could not be found in class com.google.android.gms.internal.location.zze
@@ -248,7 +249,6 @@ WARNING: /home/runner/.gradle/caches/8.11.1/transforms/d253a2d6e9532956024d3ef10
 > Task :app:mergeDebugGlobalSynthetics
 > Task :capacitor-geolocation:processDebugJavaRes
 > Task :app:mergeLibDexDebug
-> Task :capacitor-android:mergeDebugNativeLibs NO-SOURCE
 > Task :app:mergeProjectDexDebug
 > Task :capacitor-android:copyDebugJniLibsProjectOnly
 > Task :capacitor-app:mergeDebugJniLibFolders
@@ -286,15 +286,15 @@ WARNING: /home/runner/.gradle/caches/8.11.1/transforms/d253a2d6e9532956024d3ef10
 > Task :capacitor-android:extractDebugAnnotations
 > Task :capacitor-android:extractDeepLinksForAarDebug
 > Task :capacitor-android:mergeDebugGeneratedProguardFiles
-> Task :app:packageDebug
-> Task :app:createDebugApkListingFileRedirect
-> Task :app:assembleDebug
 > Task :capacitor-android:mergeDebugConsumerProguardFiles
 > Task :capacitor-android:prepareDebugArtProfile
 > Task :capacitor-android:prepareLintJarForPublish
 > Task :capacitor-app:stripDebugDebugSymbols NO-SOURCE
-> Task :capacitor-android:mergeDebugJavaResource
 > Task :capacitor-app:copyDebugJniLibsProjectAndLocalJars
+> Task :capacitor-android:mergeDebugJavaResource
+> Task :app:packageDebug
+> Task :app:createDebugApkListingFileRedirect
+> Task :app:assembleDebug
 > Task :capacitor-android:syncDebugLibJars
 > Task :capacitor-android:bundleDebugAar
 > Task :capacitor-android:assembleDebug
@@ -304,21 +304,21 @@ WARNING: /home/runner/.gradle/caches/8.11.1/transforms/d253a2d6e9532956024d3ef10
 > Task :capacitor-app:mergeDebugConsumerProguardFiles
 > Task :capacitor-app:prepareDebugArtProfile
 > Task :capacitor-app:prepareLintJarForPublish
-> Task :capacitor-app:mergeDebugJavaResource
 > Task :capacitor-camera:stripDebugDebugSymbols NO-SOURCE
+> Task :capacitor-app:mergeDebugJavaResource
+> Task :capacitor-camera:copyDebugJniLibsProjectAndLocalJars
 > Task :capacitor-app:syncDebugLibJars
 > Task :capacitor-app:bundleDebugAar
 > Task :capacitor-app:assembleDebug
-> Task :capacitor-camera:copyDebugJniLibsProjectAndLocalJars
 > Task :capacitor-camera:extractDebugAnnotations
 > Task :capacitor-camera:extractDeepLinksForAarDebug
 > Task :capacitor-camera:mergeDebugGeneratedProguardFiles
 > Task :capacitor-camera:mergeDebugConsumerProguardFiles
 > Task :capacitor-camera:prepareDebugArtProfile
-> Task :capacitor-cordova-android-plugins:stripDebugDebugSymbols NO-SOURCE
 > Task :capacitor-camera:prepareLintJarForPublish
-> Task :capacitor-camera:mergeDebugJavaResource
+> Task :capacitor-cordova-android-plugins:stripDebugDebugSymbols NO-SOURCE
 > Task :capacitor-cordova-android-plugins:copyDebugJniLibsProjectAndLocalJars
+> Task :capacitor-camera:mergeDebugJavaResource
 > Task :capacitor-cordova-android-plugins:extractDebugAnnotations
 > Task :capacitor-camera:syncDebugLibJars
 > Task :capacitor-camera:bundleDebugAar
@@ -329,12 +329,12 @@ WARNING: /home/runner/.gradle/caches/8.11.1/transforms/d253a2d6e9532956024d3ef10
 > Task :capacitor-cordova-android-plugins:prepareDebugArtProfile
 > Task :capacitor-cordova-android-plugins:prepareLintJarForPublish
 > Task :capacitor-geolocation:stripDebugDebugSymbols NO-SOURCE
-> Task :capacitor-geolocation:copyDebugJniLibsProjectAndLocalJars
 > Task :capacitor-cordova-android-plugins:mergeDebugJavaResource
-> Task :capacitor-geolocation:extractDebugAnnotations
+> Task :capacitor-geolocation:copyDebugJniLibsProjectAndLocalJars
 > Task :capacitor-cordova-android-plugins:syncDebugLibJars
 > Task :capacitor-cordova-android-plugins:bundleDebugAar
 > Task :capacitor-cordova-android-plugins:assembleDebug
+> Task :capacitor-geolocation:extractDebugAnnotations
 > Task :capacitor-geolocation:extractDeepLinksForAarDebug
 > Task :capacitor-geolocation:mergeDebugGeneratedProguardFiles
 > Task :capacitor-geolocation:mergeDebugConsumerProguardFiles
@@ -352,35 +352,35 @@ WARNING: /home/runner/.gradle/caches/8.11.1/transforms/d253a2d6e9532956024d3ef10
 > Task :capacitor-haptics:mergeDebugConsumerProguardFiles
 > Task :capacitor-haptics:prepareDebugArtProfile
 > Task :capacitor-haptics:prepareLintJarForPublish
-> Task :capacitor-network:stripDebugDebugSymbols NO-SOURCE
-> Task :capacitor-network:copyDebugJniLibsProjectAndLocalJars
 > Task :capacitor-haptics:mergeDebugJavaResource
-> Task :capacitor-network:extractDebugAnnotations
+> Task :capacitor-network:stripDebugDebugSymbols NO-SOURCE
 > Task :capacitor-haptics:syncDebugLibJars
 > Task :capacitor-haptics:bundleDebugAar
 > Task :capacitor-haptics:assembleDebug
+> Task :capacitor-network:copyDebugJniLibsProjectAndLocalJars
+> Task :capacitor-network:extractDebugAnnotations
 > Task :capacitor-network:extractDeepLinksForAarDebug
 > Task :capacitor-network:mergeDebugGeneratedProguardFiles
 > Task :capacitor-network:mergeDebugConsumerProguardFiles
 > Task :capacitor-network:prepareDebugArtProfile
 > Task :capacitor-network:prepareLintJarForPublish
-> Task :capacitor-preferences:stripDebugDebugSymbols NO-SOURCE
-> Task :capacitor-preferences:copyDebugJniLibsProjectAndLocalJars
 > Task :capacitor-network:mergeDebugJavaResource
-> Task :capacitor-preferences:extractDebugAnnotations
+> Task :capacitor-preferences:stripDebugDebugSymbols NO-SOURCE
 > Task :capacitor-network:syncDebugLibJars
 > Task :capacitor-network:bundleDebugAar
 > Task :capacitor-network:assembleDebug
+> Task :capacitor-preferences:copyDebugJniLibsProjectAndLocalJars
+> Task :capacitor-preferences:extractDebugAnnotations
 > Task :capacitor-preferences:extractDeepLinksForAarDebug
 > Task :capacitor-preferences:mergeDebugGeneratedProguardFiles
 > Task :capacitor-preferences:mergeDebugConsumerProguardFiles
 > Task :capacitor-preferences:prepareDebugArtProfile
 > Task :capacitor-preferences:prepareLintJarForPublish
 > Task :capacitor-preferences:mergeDebugJavaResource
+> Task :capacitor-status-bar:stripDebugDebugSymbols NO-SOURCE
 > Task :capacitor-preferences:syncDebugLibJars
 > Task :capacitor-preferences:bundleDebugAar
 > Task :capacitor-preferences:assembleDebug
-> Task :capacitor-status-bar:stripDebugDebugSymbols NO-SOURCE
 > Task :capacitor-status-bar:copyDebugJniLibsProjectAndLocalJars
 > Task :capacitor-status-bar:extractDebugAnnotations
 > Task :capacitor-status-bar:extractDeepLinksForAarDebug
@@ -394,5 +394,5 @@ WARNING: /home/runner/.gradle/caches/8.11.1/transforms/d253a2d6e9532956024d3ef10
 > Task :capacitor-status-bar:assembleDebug
 [Incubating] Problems report is available at: file:///home/runner/work/examenes-ipss/examenes-ipss/georeporte/android/build/reports/problems/problems-report.html
 
-BUILD SUCCESSFUL in 1m 45s
+BUILD SUCCESSFUL in 1m 38s
 276 actionable tasks: 276 executed

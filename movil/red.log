@@ -1,7 +1,0 @@
-GET https://api.open-meteo.com/v1/forecast?latitude=-33.4590983&longitude=-70.6452&current=temperature_2m,weather_code 200
-GET https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=-33.4590983&lon=-70.6452&zoom=18&accept-language=es 200
-POST https://jsonplaceholder.typicode.com/posts 201
-GET https://jsonplaceholder.typicode.com/posts?_page=1&_limit=10 200
-GET https://api.open-meteo.com/v1/forecast?latitude=-33.4590983&longitude=-70.6452&current=temperature_2m,weather_code 200
-POST https://jsonplaceholder.typicode.com/posts 201
-GET https://jsonplaceholder.typicode.com/posts?_page=1&_limit=10 200
